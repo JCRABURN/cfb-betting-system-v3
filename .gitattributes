@@ -247,3 +247,7 @@ outputs/2026-week7-owner-review/OWNER-APPROVED-WEEK-7-CUSTODY-VERIFICATION.json 
 outputs/2026-week7-owner-review/week7_final_selection_review_2026-10-13.md text eol=crlf
 outputs/2026-week7-owner-review/week7_owner_approval_candidate.json text eol=crlf
 outputs/week_1_2026_report.md text eol=crlf
+
+# Preserve exact Week 13 audit evidence and deterministic output bytes.
+outputs/2026-week13-postgame-evidence/** -text
+outputs/2026-week13-postgame-audit/** -text
