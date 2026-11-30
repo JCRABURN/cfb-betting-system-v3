@@ -1,0 +1,1667 @@
+{
+  "active_policy_changed": false,
+  "confidence_counts": {
+    "ATS": {
+      "1": 67
+    },
+    "TOTAL": {
+      "1": 24,
+      "2": 17,
+      "3": 22,
+      "4": 3,
+      "5": 1
+    }
+  },
+  "evaluated_card": "LOCAL_DRAFT_NOT_SUBMITTED",
+  "excluded_no_forecast": 2,
+  "forecasts_graded": 134,
+  "graded_games": 67,
+  "hook_counts": {
+    "LOSING_HOOK": 7,
+    "NOT_APPLICABLE": 125,
+    "WINNING_HOOK": 2
+  },
+  "ingestion": [
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard",
+      "name": "espn-scoreboard",
+      "parameters": {
+        "groups": 80,
+        "limit": 300,
+        "seasontype": 2,
+        "week": 13,
+        "year": 2026
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "de0f1de0b5619fa76569f6028753bca314f344ffeb3b0dd8ca6ec37767066421",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:20.287360+00:00",
+      "rows_accepted": 69,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 69,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401856756",
+      "parameters": {
+        "event": "401856756"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "eb0394c3e00eb0a898f6a299aed4c84c11b30b4939d63815914d724d29763619",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:20.287360+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401856757",
+      "parameters": {
+        "event": "401856757"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "0c83de43b74978f52ed347b02b04c3a557c74b7752b48fea957bb743c7cd71cf",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:20.287360+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401856758",
+      "parameters": {
+        "event": "401856758"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "8554ae864151aaafd0fec4fed84995cab8e69673d70dbd47ca00f6b0add6985a",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:20.287360+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401856759",
+      "parameters": {
+        "event": "401856759"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "bf8319cab7a989c265263574662c3c6ac2981e21e18e6f2db919a24cfc49b36e",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:20.287360+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401856760",
+      "parameters": {
+        "event": "401856760"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "feb873440806891968928fe46297c5fbbe9cb8756d9c988b4bc9262568b52efc",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:20.287360+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401856761",
+      "parameters": {
+        "event": "401856761"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "3292351dcde8cec7b8695392add3f8a0220feeda4252b7e6c4c2afe8193980b9",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:20.616552+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401856762",
+      "parameters": {
+        "event": "401856762"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "6354542b22b9353d86f6b772aa77ae8da26c326d7c73a274c4e307e127276464",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:20.632181+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401856763",
+      "parameters": {
+        "event": "401856763"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "6a09ae701a4b63266132f59f43b78deb9be6b2b67150b188aaccda1e08067a75",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:20.679541+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401856764",
+      "parameters": {
+        "event": "401856764"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "6887afa0b96c0c08ed5e8f62c5b19139a9981378ec319b1f9acdea2e1ceb902a",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:20.679541+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401856765",
+      "parameters": {
+        "event": "401856765"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "52ee369053049ec4749d6276dcb37637afdaf58116152d00615119c0b54e8747",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:20.679541+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401856873",
+      "parameters": {
+        "event": "401856873"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "ea6fcecbbdfb8f9274f7ed1da12f7c1fef37c584f11e8cf2ccf668d958d29ee9",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:20.718327+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401856874",
+      "parameters": {
+        "event": "401856874"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "d05ad0b3bbd1cacf3cefb85239ef24162c76598461de61dddf635e8492b6604f",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:20.900055+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401856875",
+      "parameters": {
+        "event": "401856875"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "c28d5736712337a6e162aa11a04bd42b595ca0da1a2cf01dbadc618e3927e1c0",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:20.915679+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401856876",
+      "parameters": {
+        "event": "401856876"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "a8865ea90f4d05fd25d6b858d808b68c1704fca9d6189388278fb38c84697433",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:20.915679+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401856877",
+      "parameters": {
+        "event": "401856877"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "1562c034b720f01528527723e2459800066f4622a7c3f99680a6f6e1df81e63d",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:20.947043+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401856878",
+      "parameters": {
+        "event": "401856878"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "2eed77d8066902158e10cf9cb759eef778629f0859697708ff0288f98766ada5",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:20.957560+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401856879",
+      "parameters": {
+        "event": "401856879"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "ad39df24bdaef24ca636ed718e14ef751063079050d9268000a0c36efa250482",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.009965+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401856880",
+      "parameters": {
+        "event": "401856880"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "78c139c65772a5cc40af88abd2b78ebd43d94e2b36762dcf1843f8b46bdca3f2",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.073293+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401858311",
+      "parameters": {
+        "event": "401858311"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "f9c9d4aa1ce8092a84410114e9e22702b7fd028a1828aa7a578b1d9a4d01ce2a",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.088955+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401858312",
+      "parameters": {
+        "event": "401858312"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "425f7f631f125b53621698ab9dd6eef04c52b464951d9e8ae51c7e975a4a374f",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.151437+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401858313",
+      "parameters": {
+        "event": "401858313"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "f6dd71ff2ed5ea691a1c1fcc25de3f093ba105a04e8bc8a2f252ea889b03ae31",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.183111+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401858314",
+      "parameters": {
+        "event": "401858314"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "1c398b854de8bdf6549b96adb3f9f29f584d82247a78e91afe35cfa4975e9265",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.277237+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401858315",
+      "parameters": {
+        "event": "401858315"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "1c95531cb51479ffb0f03d2031db26bb9885d22478a61cea121e366275ad024a",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.286283+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401858316",
+      "parameters": {
+        "event": "401858316"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "74523d0d20732f30fa5a6e0b1a90966ff223ce4616000adb8e98f3ceb68ca07b",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.301941+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401858317",
+      "parameters": {
+        "event": "401858317"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "862d9ccb83e574f9d7480760d07e13f4b3c3f418babbcb3d750ad47a37728ee8",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.317563+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401858536",
+      "parameters": {
+        "event": "401858536"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "ac5614900cad5c54e36d08c13a8e8372637e8bc7d69a4dd8d69b7b7c654227fa",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.380749+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401858537",
+      "parameters": {
+        "event": "401858537"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "c09c4781c7e42079d5eaa1b15162670714ee8c6f62a026cf6d5fce6204b9ab6a",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.443298+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401858538",
+      "parameters": {
+        "event": "401858538"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "56627bb0663f7326e76ee5d6165ce3277331af2d649b4fca1ab00d0cd2780561",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.459343+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401858539",
+      "parameters": {
+        "event": "401858539"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "e13af0e25ff8a4084e50a2407325221d89bce5e858744207137a94270ce6d05d",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.490634+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401858540",
+      "parameters": {
+        "event": "401858540"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "00c4e09e6438034f54ce77777ba7abe0a170d2cbe97ef9ae8a00de383d7c7a2a",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.539378+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401858541",
+      "parameters": {
+        "event": "401858541"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "a5f0da27c4a44a5a427e61aab2b284ad5086b3f1e3ecf9eeef97c896859487a8",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.558549+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401858542",
+      "parameters": {
+        "event": "401858542"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "e33c3bd5c57d1e90566ced8d51cf7fbb2daf70b75db2746dcb6321a625ac2c2f",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.569001+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401858543",
+      "parameters": {
+        "event": "401858543"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "8333283f31f741a31b1f8589f71a841e09a3635ad2dc6f215d6f7c1fdf8a2e67",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.615889+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401858544",
+      "parameters": {
+        "event": "401858544"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "a85ff526e500a01b62f3e9f3ecc99f1024de5adaa7564bfa6e61543a1f1f3128",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.694574+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401860926",
+      "parameters": {
+        "event": "401860926"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "c9cc189904af089f1ac2fe2ea96aa0aee25e2f3b9ea0532dd423dd21aeecb909",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.719718+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401860927",
+      "parameters": {
+        "event": "401860927"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "a46c36c63cd33b096dfe235b746c0786d3b49e5dfc60ac5a344b5244875c9478",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.758994+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401860928",
+      "parameters": {
+        "event": "401860928"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "13ee3a3c2fae4f569e57a51a987e21b5fe0787dfe50645e6cfddf7f6162819df",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.758994+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401860929",
+      "parameters": {
+        "event": "401860929"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "c80708d6366e4583ac71d776164c011c6548e2e7004de80b8b81e636f3679cd8",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.792727+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401861969",
+      "parameters": {
+        "event": "401861969"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "90a083bd247cdacad95d7a3b7ba431b3a1285cab3f62fa5444c16c396069188b",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.805233+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401862837",
+      "parameters": {
+        "event": "401862837"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "42cefe724dc5d4370d93297fce2a57a2d2e45e8d4f530821b68312566ac0f2cb",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.820865+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401862838",
+      "parameters": {
+        "event": "401862838"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "d477eb4e7fbc75130e2658878190a252e660eaff47ce0eed682d144b7efa09e8",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.884011+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401862839",
+      "parameters": {
+        "event": "401862839"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "fbb9a9e487bda5046b91cbc276c70f9f0d0d4faf98c6b1eee425f75f5189f3ff",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.899642+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401862840",
+      "parameters": {
+        "event": "401862840"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "107c4159dc5b25341caa500535007e781cb0d522b4f3b9e7aa46196dad8b7d9f",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.899642+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401862841",
+      "parameters": {
+        "event": "401862841"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "09a1cf0c6e764f9b891a6fb5f481df77c49a2bfae85a197c1bfedddf76268097",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.931002+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401862842",
+      "parameters": {
+        "event": "401862842"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "6791af0981272e0c8c2302da27abf97def1541f0bc6c85f81f65e3c60aed6d14",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.931002+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401862843",
+      "parameters": {
+        "event": "401862843"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "d0ea60d81eb90b67a0fbcdd6eb032db6eb43a208e8f7c946de51b52576159c53",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:21.962534+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401864546",
+      "parameters": {
+        "event": "401864546"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "464b2aa5c8f8a6ba2596255642687ad7000215b0164745668e86eff8b1a90e27",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.009421+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401864547",
+      "parameters": {
+        "event": "401864547"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "2dbe8d0749dca51352ed8c74c243873d40a173a97dfed55752d15977b7ac6770",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.040913+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401864548",
+      "parameters": {
+        "event": "401864548"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "a1c9102e55e356bb1621e132fa70d2a2e2328f8bc2c7f8a816d63464e3880fa1",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.059539+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401864549",
+      "parameters": {
+        "event": "401864549"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "013df4f99afbca89de9a2ed36f569dab080d0ae72ed89b2bf10b7f436c31cdec",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.072545+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401864550",
+      "parameters": {
+        "event": "401864550"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "e1d142e92435c7907fa9f8bbf2d39d3cb5fce5056a5860d30514347c8e2640bf",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.072545+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401866470",
+      "parameters": {
+        "event": "401866470"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "5ddd76aaf8f1fa881b800b1dbfca90bf9f4ce1e4f3970bd5c4c590ed2d6312f8",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.103803+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401866471",
+      "parameters": {
+        "event": "401866471"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "83ea606b847df41727e84cec578717c35eaa80d11e0713d45a979825f1b2b2c0",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.197962+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401866472",
+      "parameters": {
+        "event": "401866472"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "b18d64e7fb7bca1eca4716552af3e8d5f3a5b54b7bd6b1048f10ced345c7c6a3",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.206603+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401866473",
+      "parameters": {
+        "event": "401866473"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "524d3bbc97bc2f13c121d5290f92db0485371a0fc77fe1393514aa60b5f0ea54",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.229927+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401866474",
+      "parameters": {
+        "event": "401866474"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "63b670d536911531a544e2d2ce2d6394b2eb97c45b54a61b1e4c72f284b00974",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.255059+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401866475",
+      "parameters": {
+        "event": "401866475"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "1fb229ad1762a3336ed4a7ea2854fd2c5af912ec84ec915ed2778641e0c14e66",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.259603+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401869930",
+      "parameters": {
+        "event": "401869930"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "d2cd749d6e62a559d7cf5579d9afed18b9bd5ea5153ab56e65147410c5e0c69a",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.333494+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401869939",
+      "parameters": {
+        "event": "401869939"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "c92c53ee2caea074ab654811c54fcd93004f241d09eb1c0e50e28809cdafbec6",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.381002+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401869947",
+      "parameters": {
+        "event": "401869947"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "d97cbea554a8e8dc85c7f96a5ca1a6e7deae88fe2a238ef70fc3e1955a2fc3d1",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.381002+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401869954",
+      "parameters": {
+        "event": "401869954"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "565324e0f4062d6f7da42e9790ff8743a06ba33e5a68079e2fce29b0cf75b365",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.396634+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401869959",
+      "parameters": {
+        "event": "401869959"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "e4fe87ea5475f45abf9ab9f4b7dcdaeb875163e5660b6eae85093836ae331df2",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.396634+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401870804",
+      "parameters": {
+        "event": "401870804"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "e348eeda1235e03d9b95c73e73e149478e9c9f48f66e7e845de17321dd298dbb",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.506506+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401871062",
+      "parameters": {
+        "event": "401871062"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "f3bdaf6604f1c62086f53cac169aecca6083a621a2070733672fc0e99c5a6028",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.540102+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401871063",
+      "parameters": {
+        "event": "401871063"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "96f498cc1d7c0390c9f4771bc365709250da2323afd666079b32428f87485512",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.559658+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401871082",
+      "parameters": {
+        "event": "401871082"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "e57249f6660b86be1379d86fb01d1702a559117df33d5573831f003b4db0b2fe",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.559658+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401871083",
+      "parameters": {
+        "event": "401871083"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "06b8774f8924a2114afac6de3d2b81389e85c5141bf2ab996a011c1f623b3cbf",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.586323+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401871102",
+      "parameters": {
+        "event": "401871102"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "6dad96e8004c525fda2dc5b098abc8b63fa02c526637184a628fe88409d0815d",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.601937+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401871103",
+      "parameters": {
+        "event": "401871103"
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "8c9ebccc750d1593f13ba7eb2008c3a689607a481eb6c217d1b7276ef62ebdff",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.696070+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://api.collegefootballdata.com/games",
+      "name": "cfbd-games",
+      "parameters": {
+        "seasonType": "regular",
+        "week": 13,
+        "year": 2026
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "CFBD",
+      "raw_sha256": "6b36432331189ec46a8acba6c325e4f41f4c0d9ae7ae3fd56e3103d9ddb4ad67",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.774778+00:00",
+      "rows_accepted": 69,
+      "rows_excluded_outside_contest": 35,
+      "rows_received": 104,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://api.collegefootballdata.com/games/teams",
+      "name": "cfbd-team-stats",
+      "parameters": {
+        "seasonType": "regular",
+        "week": 13,
+        "year": 2026
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "CFBD",
+      "raw_sha256": "4e02261ac6b9dea2a54dc703b887710670438b1e903aca7ac56edd8e56b78ac2",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.774778+00:00",
+      "rows_accepted": 69,
+      "rows_excluded_outside_contest": 10,
+      "rows_received": 79,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://api.collegefootballdata.com/games/players",
+      "name": "cfbd-player-stats",
+      "parameters": {
+        "seasonType": "regular",
+        "week": 13,
+        "year": 2026
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "CFBD",
+      "raw_sha256": "4fbbfbcba5c23aff70b688b47e2fe6736aa5879446a9372f1e8aae8058e57597",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.793478+00:00",
+      "rows_accepted": 69,
+      "rows_excluded_outside_contest": 10,
+      "rows_received": 79,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://api.collegefootballdata.com/stats/game/advanced",
+      "name": "cfbd-advanced",
+      "parameters": {
+        "excludeGarbageTime": "false",
+        "seasonType": "regular",
+        "week": 13,
+        "year": 2026
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "CFBD",
+      "raw_sha256": "25b57a2bafa4ff0cc5d885f1635932622ef0f1814c420bfca0432d0518289d65",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.793478+00:00",
+      "rows_accepted": 138,
+      "rows_excluded_outside_contest": 20,
+      "rows_received": 158,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://api.collegefootballdata.com/drives",
+      "name": "cfbd-drives",
+      "parameters": {
+        "seasonType": "regular",
+        "week": 13,
+        "year": 2026
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "CFBD",
+      "raw_sha256": "4b098b987a0a6a869e50fbb9fd05f2b6bec1a103d6a6e10c21356d44720c99da",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.806495+00:00",
+      "rows_accepted": 1585,
+      "rows_excluded_outside_contest": 251,
+      "rows_received": 1836,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://api.collegefootballdata.com/plays",
+      "name": "cfbd-plays",
+      "parameters": {
+        "seasonType": "regular",
+        "week": 13,
+        "year": 2026
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "CFBD",
+      "raw_sha256": "a8f5f26aee438794d3d991332669289e2b4063401339d980580750cb87403ec3",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:22.885035+00:00",
+      "rows_accepted": 12122,
+      "rows_excluded_outside_contest": 1838,
+      "rows_received": 13960,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://api.collegefootballdata.com/lines",
+      "name": "cfbd-lines",
+      "parameters": {
+        "seasonType": "regular",
+        "week": 13,
+        "year": 2026
+      },
+      "parser_version": "week13-postgame-capture-v1",
+      "provider": "CFBD",
+      "raw_sha256": "8453e55073e6dc9545ea3584a4cc23c1835ab14b579acb1fa7da3d42f42edf65",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-11-30T20:58:23.120508+00:00",
+      "rows_accepted": 69,
+      "rows_excluded_outside_contest": 9,
+      "rows_received": 78,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    }
+  ],
+  "limitations": [
+    "No timestamp-qualified closing lines or CLV.",
+    "No actual contest submission or wager history supplied.",
+    "ATS confidence is the unchanged constant floor; research scores are unvalidated.",
+    "No causal personnel/weather/motivation attribution; no policy promotion.",
+    "Week13-only diagnostics; this audit does not claim a complete season ledger."
+  ],
+  "manual_adjustments": 0,
+  "market_observations": 138,
+  "model_metadata": {
+    "adjustment_policy": "production-adjustment-v1",
+    "ats": {
+      "code_commit_sha": "396b10250016344d2f2b1f115a42ee8ed97efb91",
+      "configuration": "walk-forward-prior-seasons-v1",
+      "data_snapshot_sha256": "a89056e582fb7d5b10302746d78bc29c215eb181e4f8d2f231ab208a240a6c04",
+      "feature_schema": "epa-differential-v1",
+      "name": "epa_only",
+      "version": "epa-only-linear-v1"
+    },
+    "ats_confidence_policy": "production-confidence-v1",
+    "ats_ranking_policy": "production-ranking-v1",
+    "ats_selection_policy": "production-selection-v1",
+    "ats_shadow_probability_policy": "ats-shadow-conservative-v1",
+    "ats_shadow_uncertainty_artifact_sha256": "2c372640d867a6a365523856a0643237e4c922f7c4f17b42787cb8d9578b9d0c",
+    "ats_shadow_uncertainty_policy": "epa-oos-predictive-uncertainty-v1",
+    "ats_training_seasons": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "ats_uncertainty_policy": "main-policy-null-uncertainty",
+    "code_commit_sha": "396b10250016344d2f2b1f115a42ee8ed97efb91",
+    "contest_key": "splashsports-cfb-2026-w13",
+    "execution_database_sha256": "35fad02bd9067c7c2d9beb6af7b3a785bbd6502ab7c451372f56b8d566c46ded",
+    "generated_at_utc": "2026-11-25T15:13:58.456506+00:00",
+    "locked_line_snapshot_sha256": "d4257238c53ebca617439faf6822957d531e83a2dd3ed2fd1128ed53a71e1515",
+    "locked_source_csv_sha256": "d579177abcfdd1f2fbc9f454b7b76c57c5649d3a5f6fed69632f0a91c3e12fd9",
+    "manual_adjustment_count": 0,
+    "official_publication_status": "NOT_PUBLISHED;LOCAL_GOVERNED_DRAFT",
+    "policy_configuration_sha256": "7e1eaa873e6a2f122bdca3366f3f65422096c8d8b1c5a60d5ba529dca157273b",
+    "season": 2026,
+    "source_database_sha256": "09d0bcda684356001bacf8bc9e42939add56b053f405564d9be924e39c0cf842",
+    "totals": {
+      "code_commit_sha": "396b10250016344d2f2b1f115a42ee8ed97efb91",
+      "configuration": "weekly-rolling-origin-component-ridge-v1",
+      "data_snapshot_sha256": "b837ff3a625739f71ed678ddd1b0686cce5150a12fc83a8b502834bc78ebb589",
+      "feature_schema": "pit-epa-levels-v1",
+      "name": "pit_epa_component_total_linear",
+      "version": "pit-epa-component-total-linear-v1"
+    },
+    "totals_and_unified_status": "SHADOW_NOT_PRODUCTION_ELIGIBLE",
+    "totals_reliability_policy": "total-reliability-v1",
+    "unified_shadow_policy": "unified-shadow-top-five-v1",
+    "week": 13
+  },
+  "original_games": 69,
+  "performance": {
+    "ATS_ALL": {
+      "abs_error_20_plus": 14,
+      "abs_error_30_plus": 6,
+      "bias_actual_minus_prediction": 1.751273,
+      "hit_rate": 0.402985,
+      "hit_rate_wilson95": [
+        0.293905,
+        0.522587
+      ],
+      "locked_line_baseline_mae": 11.619403,
+      "locked_line_baseline_rmse": 15.382074,
+      "losses": 40,
+      "mae": 13.228791,
+      "n": 67,
+      "pushes": 0,
+      "rmse": 17.371302,
+      "roi": -0.230665,
+      "units_exact": "-170/11",
+      "units_minus110": -15.454545,
+      "wins": 27
+    },
+    "ATS_RESEARCH_TOP10": {
+      "abs_error_20_plus": 3,
+      "abs_error_30_plus": 2,
+      "bias_actual_minus_prediction": -1.895922,
+      "hit_rate": 0.5,
+      "hit_rate_wilson95": [
+        0.236593,
+        0.763407
+      ],
+      "locked_line_baseline_mae": 12.7,
+      "locked_line_baseline_rmse": 15.86348,
+      "losses": 5,
+      "mae": 18.565773,
+      "n": 10,
+      "pushes": 0,
+      "rmse": 23.661039,
+      "roi": -0.045455,
+      "units_exact": "-5/11",
+      "units_minus110": -0.454545,
+      "wins": 5
+    },
+    "ATS_RESEARCH_TOP5": {
+      "abs_error_20_plus": 3,
+      "abs_error_30_plus": 2,
+      "bias_actual_minus_prediction": -7.379879,
+      "hit_rate": 0.4,
+      "hit_rate_wilson95": [
+        0.117621,
+        0.769276
+      ],
+      "locked_line_baseline_mae": 16.1,
+      "locked_line_baseline_rmse": 19.335201,
+      "losses": 3,
+      "mae": 25.643276,
+      "n": 5,
+      "pushes": 0,
+      "rmse": 30.921161,
+      "roi": -0.236364,
+      "units_exact": "-13/11",
+      "units_minus110": -1.181818,
+      "wins": 2
+    },
+    "GOVERNED_ATS_TOP5": {
+      "abs_error_20_plus": 1,
+      "abs_error_30_plus": 0,
+      "bias_actual_minus_prediction": 9.012561,
+      "hit_rate": 0.2,
+      "hit_rate_wilson95": [
+        0.036224,
+        0.624465
+      ],
+      "locked_line_baseline_mae": 6.3,
+      "locked_line_baseline_rmse": 9.415413,
+      "losses": 4,
+      "mae": 11.664432,
+      "n": 5,
+      "pushes": 0,
+      "rmse": 13.827516,
+      "roi": -0.618182,
+      "units_exact": "-34/11",
+      "units_minus110": -3.090909,
+      "wins": 1
+    },
+    "LEGACY_MIXED_RESEARCH_TOP5": {
+      "abs_error_20_plus": 2,
+      "abs_error_30_plus": 1,
+      "bias_actual_minus_prediction": 19.028129,
+      "hit_rate": 0.4,
+      "hit_rate_wilson95": [
+        0.117621,
+        0.769276
+      ],
+      "locked_line_baseline_mae": 10.5,
+      "locked_line_baseline_rmse": 15.081446,
+      "losses": 3,
+      "mae": 19.208786,
+      "n": 5,
+      "pushes": 0,
+      "rmse": 24.470039,
+      "roi": -0.236364,
+      "units_exact": "-13/11",
+      "units_minus110": -1.181818,
+      "wins": 2
+    },
+    "TOTAL_ALL": {
+      "abs_error_20_plus": 13,
+      "abs_error_30_plus": 3,
+      "bias_actual_minus_prediction": 2.739506,
+      "hit_rate": 0.402985,
+      "hit_rate_wilson95": [
+        0.293905,
+        0.522587
+      ],
+      "locked_line_baseline_mae": 11.649254,
+      "locked_line_baseline_rmse": 14.474244,
+      "losses": 40,
+      "mae": 13.137472,
+      "n": 67,
+      "pushes": 0,
+      "rmse": 16.262554,
+      "roi": -0.230665,
+      "units_exact": "-170/11",
+      "units_minus110": -15.454545,
+      "wins": 27
+    },
+    "TOTAL_RESEARCH_TOP10": {
+      "abs_error_20_plus": 3,
+      "abs_error_30_plus": 1,
+      "bias_actual_minus_prediction": 11.15889,
+      "hit_rate": 0.4,
+      "hit_rate_wilson95": [
+        0.16818,
+        0.687326
+      ],
+      "locked_line_baseline_mae": 9.9,
+      "locked_line_baseline_rmse": 13.433168,
+      "losses": 6,
+      "mae": 15.14345,
+      "n": 10,
+      "pushes": 0,
+      "rmse": 20.021117,
+      "roi": -0.236364,
+      "units_exact": "-26/11",
+      "units_minus110": -2.363636,
+      "wins": 4
+    },
+    "TOTAL_RESEARCH_TOP5": {
+      "abs_error_20_plus": 2,
+      "abs_error_30_plus": 1,
+      "bias_actual_minus_prediction": 19.028129,
+      "hit_rate": 0.4,
+      "hit_rate_wilson95": [
+        0.117621,
+        0.769276
+      ],
+      "locked_line_baseline_mae": 10.5,
+      "locked_line_baseline_rmse": 15.081446,
+      "losses": 3,
+      "mae": 19.208786,
+      "n": 5,
+      "pushes": 0,
+      "rmse": 24.470039,
+      "roi": -0.236364,
+      "units_exact": "-13/11",
+      "units_minus110": -1.181818,
+      "wins": 2
+    }
+  },
+  "qualified_closes": 0,
+  "score_discrepancies": 0,
+  "season": 2026,
+  "status": "GRADING_COMPLETE_CLV_INCOMPLETE",
+  "validated_scoring_sequences": 134,
+  "week": 13
+}
