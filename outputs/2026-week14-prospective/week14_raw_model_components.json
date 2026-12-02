@@ -1,0 +1,827 @@
+{
+  "ats_model": {
+    "coefficients": [
+      35.089014249343435
+    ],
+    "data_snapshot_sha256": "b42470bb501d71383e7a4ddc85d63a756b754284fe3b624fbf37de1ce3707a23",
+    "intercept": 3.806602472343407,
+    "name": "epa_only",
+    "training_rows": 4830,
+    "training_seasons": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "version": "epa-only-linear-v1"
+  },
+  "card_generated_at_utc": "2026-12-02T16:20:08.562441+00:00",
+  "code_commit_sha": "3338514e4be034c1e61f5ec5bfc46032f231301d",
+  "games": [
+    {
+      "ats": {
+        "coefficients": [
+          35.089014249343435
+        ],
+        "epa_differential": 0.23469433963943037,
+        "governed_selected_side": "away",
+        "governed_uncertainty_points": null,
+        "intercept": 3.806602472343407,
+        "prediction_generated_at": "2026-12-02T16:19:59.007081+00:00",
+        "prediction_id": 1,
+        "projected_home_margin": 12.041795500191627,
+        "selected_margin_advantage_points": 1.4582044998083727,
+        "shadow_score_not_empirically_calibrated": 0.5072910224990419,
+        "shadow_score_transform": "min(0.60,0.50+0.005*selected_margin_advantage_points)"
+      },
+      "away": "Jacksonville State",
+      "game_id": 401869535,
+      "home": "Liberty",
+      "kickoff_utc": "2026-12-04T23:00:00+00:00",
+      "locked_home_spread": -13.5,
+      "locked_line_id": 1,
+      "non_model_context": {
+        "coaching": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "injury": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "market": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "qb": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "travel_rest": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "weather": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW"
+      },
+      "raw_point_in_time_package": {
+        "away_days_rest": 6,
+        "away_stats": {
+          "as_of_season": 2026,
+          "as_of_week": 13,
+          "defense_epa_play": 0.056880064346912756,
+          "defense_success_rate": 0.4089068825910931,
+          "havoc_rate": 0.157,
+          "is_prior_season_fallback": false,
+          "offense_epa_play": 0.14150924041903182,
+          "offense_success_rate": 0.4586894586894587
+        },
+        "home_days_rest": 6,
+        "home_stats": {
+          "as_of_season": 2026,
+          "as_of_week": 13,
+          "defense_epa_play": -0.031297909761194634,
+          "defense_success_rate": 0.3427620632279534,
+          "havoc_rate": 0.183,
+          "is_prior_season_fallback": false,
+          "offense_epa_play": 0.2880256059503548,
+          "offense_success_rate": 0.5293276108726752
+        }
+      },
+      "totals": {
+        "calibration_slope": 1.0,
+        "feature_snapshot_sha256": "6c798b943a8a7f3e6e1366ccb3b7bf9aaaf3593ad3dd3a47eb29e6ace3eff53a",
+        "features": [
+          0.2880256059503548,
+          -0.031297909761194634,
+          0.14150924041903182,
+          0.056880064346912756
+        ],
+        "locked_total": 51.5,
+        "prediction_generated_at": "2026-12-02T16:19:59.007081+00:00",
+        "prediction_id": 1,
+        "projected_away_points": 18.470823941005072,
+        "projected_home_points": 31.62466727830244,
+        "projected_total": 50.09549121930751,
+        "raw_over_probability_normal_assumption": 0.46649476174841537,
+        "residual_uncertainty_points": 16.703608444826465,
+        "selected_direction": "under",
+        "shadow_selected_score_not_empirically_calibrated": 0.5335052382515846,
+        "z_score": -0.08408415375226906
+      }
+    },
+    {
+      "ats": {
+        "coefficients": [
+          35.089014249343435
+        ],
+        "epa_differential": 0.020909873192082068,
+        "governed_selected_side": "home",
+        "governed_uncertainty_points": null,
+        "intercept": 3.806602472343407,
+        "prediction_generated_at": "2026-12-02T16:19:59.007081+00:00",
+        "prediction_id": 2,
+        "projected_home_margin": 4.540309310732339,
+        "selected_margin_advantage_points": 2.040309310732339,
+        "shadow_score_not_empirically_calibrated": 0.5102015465536617,
+        "shadow_score_transform": "min(0.60,0.50+0.005*selected_margin_advantage_points)"
+      },
+      "away": "Louisiana Tech",
+      "game_id": 401869546,
+      "home": "Georgia Southern",
+      "kickoff_utc": "2026-12-05T00:00:00+00:00",
+      "locked_home_spread": -2.5,
+      "locked_line_id": 2,
+      "non_model_context": {
+        "coaching": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "injury": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "market": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "qb": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "travel_rest": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "weather": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW"
+      },
+      "raw_point_in_time_package": {
+        "away_days_rest": 6,
+        "away_stats": {
+          "as_of_season": 2026,
+          "as_of_week": 13,
+          "defense_epa_play": -0.025483760799938568,
+          "defense_success_rate": 0.3790446841294299,
+          "havoc_rate": 0.221,
+          "is_prior_season_fallback": false,
+          "offense_epa_play": 0.18554511805490434,
+          "offense_success_rate": 0.43759630200308164
+        },
+        "home_days_rest": 6,
+        "home_stats": {
+          "as_of_season": 2026,
+          "as_of_week": 13,
+          "defense_epa_play": -0.02762541893260031,
+          "defense_success_rate": 0.37065052950075644,
+          "havoc_rate": 0.206,
+          "is_prior_season_fallback": false,
+          "offense_epa_play": 0.20431333311432465,
+          "offense_success_rate": 0.45539280958721706
+        }
+      },
+      "totals": {
+        "calibration_slope": 1.0,
+        "feature_snapshot_sha256": "734fc4267eea0650b615ce2b42e50c3910289048298bf09989c5f5d0330aed16",
+        "features": [
+          0.20431333311432465,
+          -0.02762541893260031,
+          0.18554511805490434,
+          -0.025483760799938568
+        ],
+        "locked_total": 53.5,
+        "prediction_generated_at": "2026-12-02T16:19:59.007081+00:00",
+        "prediction_id": 2,
+        "projected_away_points": 21.042512412137487,
+        "projected_home_points": 26.83926003455057,
+        "projected_total": 47.88177244668806,
+        "raw_over_probability_normal_assumption": 0.3683041776875431,
+        "residual_uncertainty_points": 16.703608444826465,
+        "selected_direction": "under",
+        "shadow_selected_score_not_empirically_calibrated": 0.6316958223124569,
+        "z_score": -0.3363481353067785
+      }
+    },
+    {
+      "ats": {
+        "coefficients": [
+          35.089014249343435
+        ],
+        "epa_differential": 0.24877179200857186,
+        "governed_selected_side": "away",
+        "governed_uncertainty_points": null,
+        "intercept": 3.806602472343407,
+        "prediction_generated_at": "2026-12-02T16:19:59.007081+00:00",
+        "prediction_id": 3,
+        "projected_home_margin": 12.535759426966885,
+        "selected_margin_advantage_points": 3.9642405730331145,
+        "shadow_score_not_empirically_calibrated": 0.5198212028651655,
+        "shadow_score_transform": "min(0.60,0.50+0.005*selected_margin_advantage_points)"
+      },
+      "away": "San Diego State",
+      "game_id": 401869542,
+      "home": "Boise State",
+      "kickoff_utc": "2026-12-05T01:00:00+00:00",
+      "locked_home_spread": -16.5,
+      "locked_line_id": 3,
+      "non_model_context": {
+        "coaching": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "injury": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "market": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "qb": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "travel_rest": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "weather": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW"
+      },
+      "raw_point_in_time_package": {
+        "away_days_rest": 6,
+        "away_stats": {
+          "as_of_season": 2026,
+          "as_of_week": 13,
+          "defense_epa_play": 0.09926856324636735,
+          "defense_success_rate": 0.4633251833740831,
+          "havoc_rate": 0.12,
+          "is_prior_season_fallback": false,
+          "offense_epa_play": 0.0590557795784716,
+          "offense_success_rate": 0.3850574712643678
+        },
+        "home_days_rest": 6,
+        "home_stats": {
+          "as_of_season": 2026,
+          "as_of_week": 13,
+          "defense_epa_play": 0.14006220067535616,
+          "defense_success_rate": 0.4094052558782849,
+          "havoc_rate": 0.159,
+          "is_prior_season_fallback": false,
+          "offense_epa_play": 0.3486212090160323,
+          "offense_success_rate": 0.49454545454545457
+        }
+      },
+      "totals": {
+        "calibration_slope": 1.0,
+        "feature_snapshot_sha256": "d7c0b2bfef9d7df1c1461fd7c15dd4c029d5fda6bf9ba4dd5841e7f1da2ff01c",
+        "features": [
+          0.3486212090160323,
+          0.14006220067535616,
+          0.0590557795784716,
+          0.09926856324636735
+        ],
+        "locked_total": 57.5,
+        "prediction_generated_at": "2026-12-02T16:19:59.007081+00:00",
+        "prediction_id": 3,
+        "projected_away_points": 20.39229047876148,
+        "projected_home_points": 33.33689612353294,
+        "projected_total": 53.72918660229442,
+        "raw_over_probability_normal_assumption": 0.4106985438904029,
+        "residual_uncertainty_points": 16.703608444826465,
+        "selected_direction": "under",
+        "shadow_selected_score_not_empirically_calibrated": 0.589301456109597,
+        "z_score": -0.22574843095495922
+      }
+    },
+    {
+      "ats": {
+        "coefficients": [
+          35.089014249343435
+        ],
+        "epa_differential": 0.08121410708375007,
+        "governed_selected_side": "home",
+        "governed_uncertainty_points": null,
+        "intercept": 3.806602472343407,
+        "prediction_generated_at": "2026-12-02T16:19:59.007081+00:00",
+        "prediction_id": 4,
+        "projected_home_margin": 6.6563254330528165,
+        "selected_margin_advantage_points": 4.1563254330528165,
+        "shadow_score_not_empirically_calibrated": 0.5207816271652641,
+        "shadow_score_transform": "min(0.60,0.50+0.005*selected_margin_advantage_points)"
+      },
+      "away": "Texas Tech",
+      "game_id": 401869533,
+      "home": "Utah",
+      "kickoff_utc": "2026-12-05T01:00:00+00:00",
+      "locked_home_spread": -2.5,
+      "locked_line_id": 4,
+      "non_model_context": {
+        "coaching": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "injury": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "market": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "qb": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "travel_rest": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "weather": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW"
+      },
+      "raw_point_in_time_package": {
+        "away_days_rest": 8,
+        "away_stats": {
+          "as_of_season": 2026,
+          "as_of_week": 13,
+          "defense_epa_play": -0.013214350116666128,
+          "defense_success_rate": 0.3686868686868687,
+          "havoc_rate": 0.169,
+          "is_prior_season_fallback": false,
+          "offense_epa_play": 0.1820569927340565,
+          "offense_success_rate": 0.44198174706649285
+        },
+        "home_days_rest": 6,
+        "home_stats": {
+          "as_of_season": 2026,
+          "as_of_week": 13,
+          "defense_epa_play": 0.026406050313827825,
+          "defense_success_rate": 0.37712519319938176,
+          "havoc_rate": 0.168,
+          "is_prior_season_fallback": false,
+          "offense_epa_play": 0.3028915002483005,
+          "offense_success_rate": 0.49854227405247814
+        }
+      },
+      "totals": {
+        "calibration_slope": 1.0,
+        "feature_snapshot_sha256": "b2e5fc9f1fe60865a7c0881cbf1f49144cf81a07b7c8e5395a8f1920837b45f5",
+        "features": [
+          0.3028915002483005,
+          0.026406050313827825,
+          0.1820569927340565,
+          -0.013214350116666128
+        ],
+        "locked_total": 61.5,
+        "prediction_generated_at": "2026-12-02T16:19:59.007081+00:00",
+        "prediction_id": 4,
+        "projected_away_points": 21.527115368216617,
+        "projected_home_points": 29.424612264517975,
+        "projected_total": 50.95172763273459,
+        "raw_over_probability_normal_assumption": 0.2638579274705908,
+        "residual_uncertainty_points": 16.703608444826465,
+        "selected_direction": "under",
+        "shadow_selected_score_not_empirically_calibrated": 0.7361420725294092,
+        "z_score": -0.631496625540961
+      }
+    },
+    {
+      "ats": {
+        "coefficients": [
+          35.089014249343435
+        ],
+        "epa_differential": 0.017943064063113662,
+        "governed_selected_side": "away",
+        "governed_uncertainty_points": null,
+        "intercept": 3.806602472343407,
+        "prediction_generated_at": "2026-12-02T16:19:59.007081+00:00",
+        "prediction_id": 5,
+        "projected_home_margin": 4.436206902930884,
+        "selected_margin_advantage_points": 2.063793097069116,
+        "shadow_score_not_empirically_calibrated": 0.5103189654853456,
+        "shadow_score_transform": "min(0.60,0.50+0.005*selected_margin_advantage_points)"
+      },
+      "away": "North Dakota State",
+      "game_id": 401874049,
+      "home": "New Mexico",
+      "kickoff_utc": "2026-12-05T02:00:00+00:00",
+      "locked_home_spread": -6.5,
+      "locked_line_id": 5,
+      "non_model_context": {
+        "coaching": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "injury": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "market": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "qb": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "travel_rest": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "weather": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW"
+      },
+      "raw_point_in_time_package": {
+        "away_days_rest": 7,
+        "away_stats": {
+          "as_of_season": 2026,
+          "as_of_week": 13,
+          "defense_epa_play": -0.12219421330744146,
+          "defense_success_rate": 0.3635036496350365,
+          "havoc_rate": 0.199,
+          "is_prior_season_fallback": false,
+          "offense_epa_play": 0.12312141407113422,
+          "offense_success_rate": 0.40710382513661203
+        },
+        "home_days_rest": 7,
+        "home_stats": {
+          "as_of_season": 2026,
+          "as_of_week": 13,
+          "defense_epa_play": -0.13405148778330586,
+          "defense_success_rate": 0.3079416531604538,
+          "havoc_rate": 0.242,
+          "is_prior_season_fallback": false,
+          "offense_epa_play": 0.12920720365838348,
+          "offense_success_rate": 0.4289897510980966
+        }
+      },
+      "totals": {
+        "calibration_slope": 1.0,
+        "feature_snapshot_sha256": "94161fe9bc07bf5dfac7ac3a5842858f2b797d8e68e37fd2494f0b1747f8e63f",
+        "features": [
+          0.12920720365838348,
+          -0.13405148778330586,
+          0.12312141407113422,
+          -0.12219421330744146
+        ],
+        "locked_total": 39.5,
+        "prediction_generated_at": "2026-12-02T16:19:59.007081+00:00",
+        "prediction_id": 5,
+        "projected_away_points": 17.7391742033929,
+        "projected_home_points": 23.994579457292406,
+        "projected_total": 41.73375366068531,
+        "raw_over_probability_normal_assumption": 0.5531914881955603,
+        "residual_uncertainty_points": 16.703608444826465,
+        "selected_direction": "over",
+        "shadow_selected_score_not_empirically_calibrated": 0.5531914881955603,
+        "z_score": 0.13372880884173025
+      }
+    },
+    {
+      "ats": {
+        "coefficients": [
+          35.089014249343435
+        ],
+        "epa_differential": -0.2298971403746258,
+        "governed_selected_side": "home",
+        "governed_uncertainty_points": null,
+        "intercept": 3.806602472343407,
+        "prediction_generated_at": "2026-12-02T16:19:59.007081+00:00",
+        "prediction_id": 6,
+        "projected_home_margin": -4.260261562145146,
+        "selected_margin_advantage_points": 3.2397384378548537,
+        "shadow_score_not_empirically_calibrated": 0.5161986921892743,
+        "shadow_score_transform": "min(0.60,0.50+0.005*selected_margin_advantage_points)"
+      },
+      "away": "Toledo",
+      "game_id": 401869536,
+      "home": "Buffalo",
+      "kickoff_utc": "2026-12-05T17:00:00+00:00",
+      "locked_home_spread": 7.5,
+      "locked_line_id": 6,
+      "non_model_context": {
+        "coaching": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "injury": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "market": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "qb": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "travel_rest": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "weather": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW"
+      },
+      "raw_point_in_time_package": {
+        "away_days_rest": 8,
+        "away_stats": {
+          "as_of_season": 2026,
+          "as_of_week": 13,
+          "defense_epa_play": -0.055288944577943464,
+          "defense_success_rate": 0.3355525965379494,
+          "havoc_rate": 0.195,
+          "is_prior_season_fallback": false,
+          "offense_epa_play": 0.1820971077446644,
+          "offense_success_rate": 0.42912873862158646
+        },
+        "home_days_rest": 8,
+        "home_stats": {
+          "as_of_season": 2026,
+          "as_of_week": 13,
+          "defense_epa_play": 0.06869563614042698,
+          "defense_success_rate": 0.4025641025641026,
+          "havoc_rate": 0.16,
+          "is_prior_season_fallback": false,
+          "offense_epa_play": 0.07618454808840902,
+          "offense_success_rate": 0.37753882915173237
+        }
+      },
+      "totals": {
+        "calibration_slope": 1.0,
+        "feature_snapshot_sha256": "4cd6ab359a4760b86d633575ab67589e81e440bca5f35b934023478d61464125",
+        "features": [
+          0.07618454808840902,
+          0.06869563614042698,
+          0.1820971077446644,
+          -0.055288944577943464
+        ],
+        "locked_total": 49.5,
+        "prediction_generated_at": "2026-12-02T16:19:59.007081+00:00",
+        "prediction_id": 6,
+        "projected_away_points": 25.060552463122193,
+        "projected_home_points": 21.51700334503498,
+        "projected_total": 46.57755580815717,
+        "raw_over_probability_normal_assumption": 0.4305559822756019,
+        "residual_uncertainty_points": 16.703608444826465,
+        "selected_direction": "under",
+        "shadow_selected_score_not_empirically_calibrated": 0.5694440177243981,
+        "z_score": -0.174958854040187
+      }
+    },
+    {
+      "ats": {
+        "coefficients": [
+          35.089014249343435
+        ],
+        "epa_differential": -0.12111222133043137,
+        "governed_selected_side": "away",
+        "governed_uncertainty_points": null,
+        "intercept": 3.806602472343407,
+        "prediction_generated_at": "2026-12-02T16:19:59.007081+00:00",
+        "prediction_id": 7,
+        "projected_home_margin": -0.4431059876897354,
+        "selected_margin_advantage_points": 3.9431059876897354,
+        "shadow_score_not_empirically_calibrated": 0.5197155299384487,
+        "shadow_score_transform": "min(0.60,0.50+0.005*selected_margin_advantage_points)"
+      },
+      "away": "Wake Forest",
+      "game_id": 401858318,
+      "home": "Miami",
+      "kickoff_utc": "2026-12-05T17:00:00+00:00",
+      "locked_home_spread": -3.5,
+      "locked_line_id": 7,
+      "non_model_context": {
+        "coaching": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "injury": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "market": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "qb": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "travel_rest": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "weather": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW"
+      },
+      "raw_point_in_time_package": {
+        "away_days_rest": 6,
+        "away_stats": {
+          "as_of_season": 2026,
+          "as_of_week": 13,
+          "defense_epa_play": -0.0025183451303047587,
+          "defense_success_rate": 0.3780487804878049,
+          "havoc_rate": 0.158,
+          "is_prior_season_fallback": false,
+          "offense_epa_play": 0.4085262367495821,
+          "offense_success_rate": 0.5226209048361935
+        },
+        "home_days_rest": 7,
+        "home_stats": {
+          "as_of_season": 2026,
+          "as_of_week": 13,
+          "defense_epa_play": 0.08955632428570462,
+          "defense_success_rate": 0.3963815789473684,
+          "havoc_rate": 0.148,
+          "is_prior_season_fallback": false,
+          "offense_epa_play": 0.37948868483516013,
+          "offense_success_rate": 0.5139664804469274
+        }
+      },
+      "totals": {
+        "calibration_slope": 1.0,
+        "feature_snapshot_sha256": "6981477cbd39774af9a02507c205930c0599214b5227b2ca842fc932235ad027",
+        "features": [
+          0.37948868483516013,
+          0.08955632428570462,
+          0.4085262367495821,
+          -0.0025183451303047587
+        ],
+        "locked_total": 58.5,
+        "prediction_generated_at": "2026-12-02T16:19:59.007081+00:00",
+        "prediction_id": 7,
+        "projected_away_points": 28.428819019923996,
+        "projected_home_points": 29.26876120278346,
+        "projected_total": 57.69758022270746,
+        "raw_over_probability_normal_assumption": 0.48084269663330276,
+        "residual_uncertainty_points": 16.703608444826465,
+        "selected_direction": "under",
+        "shadow_selected_score_not_empirically_calibrated": 0.5191573033666973,
+        "z_score": -0.04803870851876152
+      }
+    },
+    {
+      "ats": null,
+      "away": "Alabama A&M",
+      "fallback_code": "locked_line_underdog",
+      "fallback_selected_side": "away",
+      "game_id": 401872642,
+      "home": "Prairie View A&M",
+      "kickoff_utc": "2026-12-05T19:00:00+00:00",
+      "locked_home_spread": -1.5,
+      "locked_line_id": 8,
+      "raw_point_in_time_package": null,
+      "status": "EXPLICIT_MISSING_POINT_IN_TIME_EPA",
+      "total_skip_reason": "missing_total_prediction",
+      "totals": null
+    },
+    {
+      "ats": {
+        "coefficients": [
+          35.089014249343435
+        ],
+        "epa_differential": 0.282647991115725,
+        "governed_selected_side": "home",
+        "governed_uncertainty_points": null,
+        "intercept": 3.806602472343407,
+        "prediction_generated_at": "2026-12-02T16:19:59.007081+00:00",
+        "prediction_id": 8,
+        "projected_home_margin": 13.724441860151376,
+        "selected_margin_advantage_points": 4.2244418601513765,
+        "shadow_score_not_empirically_calibrated": 0.5211222093007569,
+        "shadow_score_transform": "min(0.60,0.50+0.005*selected_margin_advantage_points)"
+      },
+      "away": "Texas",
+      "game_id": 401869545,
+      "home": "Georgia",
+      "kickoff_utc": "2026-12-05T21:00:00+00:00",
+      "locked_home_spread": -9.5,
+      "locked_line_id": 9,
+      "non_model_context": {
+        "coaching": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "injury": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "market": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "qb": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "travel_rest": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "weather": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW"
+      },
+      "raw_point_in_time_package": {
+        "away_days_rest": 7,
+        "away_stats": {
+          "as_of_season": 2026,
+          "as_of_week": 13,
+          "defense_epa_play": -0.026205061137116716,
+          "defense_success_rate": 0.3405698778833107,
+          "havoc_rate": 0.187,
+          "is_prior_season_fallback": false,
+          "offense_epa_play": 0.058220852652359,
+          "offense_success_rate": 0.4109772423025435
+        },
+        "home_days_rest": 7,
+        "home_stats": {
+          "as_of_season": 2026,
+          "as_of_week": 13,
+          "defense_epa_play": -0.034070595175160964,
+          "defense_success_rate": 0.35074626865671643,
+          "havoc_rate": 0.19,
+          "is_prior_season_fallback": false,
+          "offense_epa_play": 0.3330033097300397,
+          "offense_success_rate": 0.5277777777777778
+        }
+      },
+      "totals": {
+        "calibration_slope": 1.0,
+        "feature_snapshot_sha256": "e43d562a192ee1ef9bae017ab06d313449a1a3c2f12eba2e17cdf6a3bf286aeb",
+        "features": [
+          0.3330033097300397,
+          -0.034070595175160964,
+          0.058220852652359,
+          -0.026205061137116716
+        ],
+        "locked_total": 44.5,
+        "prediction_generated_at": "2026-12-02T16:19:59.007081+00:00",
+        "prediction_id": 8,
+        "projected_away_points": 16.417898552544234,
+        "projected_home_points": 31.65532014132809,
+        "projected_total": 48.07321869387232,
+        "raw_over_probability_normal_assumption": 0.5846948761750173,
+        "residual_uncertainty_points": 16.703608444826465,
+        "selected_direction": "over",
+        "shadow_selected_score_not_empirically_calibrated": 0.5846948761750174,
+        "z_score": 0.21391896880694888
+      }
+    },
+    {
+      "ats": {
+        "coefficients": [
+          35.089014249343435
+        ],
+        "epa_differential": -0.058073062447550824,
+        "governed_selected_side": "away",
+        "governed_uncertainty_points": null,
+        "intercept": 3.806602472343407,
+        "prediction_generated_at": "2026-12-02T16:19:59.007081+00:00",
+        "prediction_id": 9,
+        "projected_home_margin": 1.768875956618285,
+        "selected_margin_advantage_points": 5.731124043381715,
+        "shadow_score_not_empirically_calibrated": 0.5286556202169086,
+        "shadow_score_transform": "min(0.60,0.50+0.005*selected_margin_advantage_points)"
+      },
+      "away": "North Texas",
+      "game_id": 401869532,
+      "home": "UTSA",
+      "kickoff_utc": "2026-12-06T01:00:00+00:00",
+      "locked_home_spread": -7.5,
+      "locked_line_id": 10,
+      "non_model_context": {
+        "coaching": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "injury": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "market": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "qb": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "travel_rest": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "weather": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW"
+      },
+      "raw_point_in_time_package": {
+        "away_days_rest": 7,
+        "away_stats": {
+          "as_of_season": 2026,
+          "as_of_week": 13,
+          "defense_epa_play": 0.10922779426187786,
+          "defense_success_rate": 0.4231843575418994,
+          "havoc_rate": 0.163,
+          "is_prior_season_fallback": false,
+          "offense_epa_play": 0.2718522291873021,
+          "offense_success_rate": 0.4663278271918678
+        },
+        "home_days_rest": 8,
+        "home_stats": {
+          "as_of_season": 2026,
+          "as_of_week": 13,
+          "defense_epa_play": 0.09223626023981131,
+          "defense_success_rate": 0.3979848866498741,
+          "havoc_rate": 0.161,
+          "is_prior_season_fallback": false,
+          "offense_epa_play": 0.19678763271768476,
+          "offense_success_rate": 0.43908629441624364
+        }
+      },
+      "totals": {
+        "calibration_slope": 1.0,
+        "feature_snapshot_sha256": "e5661c7dd49574cd3d0e97826f5eee8485905980c3906c7252ee8f41da14dc91",
+        "features": [
+          0.19678763271768476,
+          0.09223626023981131,
+          0.2718522291873021,
+          0.10922779426187786
+        ],
+        "locked_total": 54.5,
+        "prediction_generated_at": "2026-12-02T16:19:59.007081+00:00",
+        "prediction_id": 9,
+        "projected_away_points": 25.820162561593598,
+        "projected_home_points": 27.898951252378797,
+        "projected_total": 53.7191138139724,
+        "raw_over_probability_normal_assumption": 0.48135641896285364,
+        "residual_uncertainty_points": 16.703608444826465,
+        "selected_direction": "under",
+        "shadow_selected_score_not_empirically_calibrated": 0.5186435810371464,
+        "z_score": -0.04674955047030341
+      }
+    },
+    {
+      "ats": {
+        "coefficients": [
+          35.089014249343435
+        ],
+        "epa_differential": 0.0738331429854954,
+        "governed_selected_side": "away",
+        "governed_uncertainty_points": null,
+        "intercept": 3.806602472343407,
+        "prediction_generated_at": "2026-12-02T16:19:59.007081+00:00",
+        "prediction_id": 10,
+        "projected_home_margin": 6.397334678635266,
+        "selected_margin_advantage_points": 8.102665321364734,
+        "shadow_score_not_empirically_calibrated": 0.5405133266068237,
+        "shadow_score_transform": "min(0.60,0.50+0.005*selected_margin_advantage_points)"
+      },
+      "away": "UCLA",
+      "game_id": 401869534,
+      "home": "Indiana",
+      "kickoff_utc": "2026-12-06T01:00:00+00:00",
+      "locked_home_spread": -14.5,
+      "locked_line_id": 11,
+      "non_model_context": {
+        "coaching": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "injury": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "market": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "qb": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "travel_rest": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW",
+        "weather": "NOT_USED_IN_RAW_MODEL;PENDING_SEPARATE_SOURCED_REVIEW"
+      },
+      "raw_point_in_time_package": {
+        "away_days_rest": 7,
+        "away_stats": {
+          "as_of_season": 2026,
+          "as_of_week": 13,
+          "defense_epa_play": -0.12401696378433899,
+          "defense_success_rate": 0.3499308437067773,
+          "havoc_rate": 0.196,
+          "is_prior_season_fallback": false,
+          "offense_epa_play": 0.09444819232585228,
+          "offense_success_rate": 0.4387617765814266
+        },
+        "home_days_rest": 7,
+        "home_stats": {
+          "as_of_season": 2026,
+          "as_of_week": 13,
+          "defense_epa_play": -0.019455528609510674,
+          "defense_success_rate": 0.360056258790436,
+          "havoc_rate": 0.188,
+          "is_prior_season_fallback": false,
+          "offense_epa_play": 0.272842770486176,
+          "offense_success_rate": 0.43157894736842106
+        }
+      },
+      "totals": {
+        "calibration_slope": 1.0,
+        "feature_snapshot_sha256": "051f94b40c37a93efd373ce219e937e718d809983e11cf0f89310abbdd75a108",
+        "features": [
+          0.272842770486176,
+          -0.019455528609510674,
+          0.09444819232585228,
+          -0.12401696378433899
+        ],
+        "locked_total": 38.5,
+        "prediction_generated_at": "2026-12-02T16:19:59.007081+00:00",
+        "prediction_id": 10,
+        "projected_away_points": 18.997823836412255,
+        "projected_home_points": 27.125699284961776,
+        "projected_total": 46.123523121374035,
+        "raw_over_probability_normal_assumption": 0.6759487359287881,
+        "residual_uncertainty_points": 16.703608444826465,
+        "selected_direction": "over",
+        "shadow_selected_score_not_empirically_calibrated": 0.6759487359287881,
+        "z_score": 0.45639977412995664
+      }
+    }
+  ],
+  "generated_at_utc": "2026-12-02T16:20:14.328346+00:00",
+  "status": "PREGAME_COMPONENT_REPLAY_VERIFIED",
+  "totals_model": {
+    "data_snapshot_sha256": "b8e48027c2bb7274b0d2aee313a1dd8e66736f8ff586e6cf5f9d195b54ff9fcf",
+    "fitted": {
+      "away_coefficients": [
+        -8.950060359337721,
+        28.56258180926414,
+        25.869421469741624,
+        -7.022258586382001
+      ],
+      "away_intercept": 18.681283945299796,
+      "home_coefficients": [
+        28.51343886063261,
+        -10.19164677671949,
+        -8.62623955922474,
+        24.054124584685454
+      ],
+      "home_intercept": 22.945581985117535,
+      "training_count": 5379,
+      "uncertainty_points": 16.703608444826465
+    },
+    "name": "pit_epa_component_total_linear",
+    "training_dataset_sha256": "e22ec0b9acd1eb961734513918c6c557d1a405d8a38cbaff445e0d3c4e581916",
+    "training_rows": 5379,
+    "version": "pit-epa-component-total-linear-v1"
+  }
+}

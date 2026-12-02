@@ -1,0 +1,16 @@
+{
+  "confidence_counts": {
+    "1": 11
+  },
+  "contest_picks": 11,
+  "elapsed_exclusions": 0,
+  "feature_fallbacks": 0,
+  "locked_line_preservation": "PASS",
+  "model_fallbacks": 1,
+  "neutral_orientation_mappings": 1,
+  "original_games": 11,
+  "raw_component_replay": "PASS",
+  "status": "LOCAL_DRAFT_MODEL_RUN_COMPLETE",
+  "top_five_count": 5,
+  "upcoming_forecasts": 10
+}
