@@ -1,0 +1,130 @@
+{
+  "status": "FAILED_BEFORE_LOCKS_OR_FORECASTS",
+  "code_commit": "833bbf5",
+  "reason": "legacy CfbdGamesParser requires classification=fbs; mixed source-contest batch quarantined",
+  "database": "data/production_inputs/week14-execution.db",
+  "database_sha256": "d4044c2028e71c47046fb9b438691fdef1f79e9ed1c74cc839efecb60db8d766",
+  "rejections": [
+    {
+      "id": 1,
+      "ingestion_run_id": 13,
+      "record_index": 0,
+      "provider_record_id": null,
+      "rejection_code": "conflicting_game_mapping",
+      "rejection_reason": "CFBD game conflicts with requested season/week/FBS classification",
+      "raw_record_sha256": "87a9a0ee06fe181b8f183fe381677c779c245553b9cc0eec96d14d075e74b3cf",
+      "raw_record": "{\"attendance\":null,\"awayClassification\":\"fbs\",\"awayConference\":\"Conference USA\",\"awayId\":55,\"awayLineScores\":null,\"awayPoints\":null,\"awayPostgameElo\":null,\"awayPostgameWinProbability\":null,\"awayPregameElo\":1497,\"awayTeam\":\"Jacksonville State\",\"completed\":false,\"conferenceGame\":false,\"excitementIndex\":null,\"highlights\":\"\",\"homeClassification\":\"fbs\",\"homeConference\":\"Conference USA\",\"homeId\":2335,\"homeLineScores\":null,\"homePoints\":null,\"homePostgameElo\":null,\"homePostgameWinProbability\":null,\"homePregameElo\":1819,\"homeTeam\":\"Liberty\",\"id\":401869535,\"neutralSite\":false,\"notes\":\"Conference USA Championship\",\"playoff\":null,\"season\":2026,\"seasonType\":\"regular\",\"startDate\":\"2026-12-04T23:00:00.000Z\",\"startTimeTBD\":false,\"venue\":\"Williams Stadium (VA)\",\"venueId\":3992,\"week\":14}",
+      "rejected_at": "2026-12-02T16:17:54.031300+00:00"
+    },
+    {
+      "id": 2,
+      "ingestion_run_id": 13,
+      "record_index": 1,
+      "provider_record_id": null,
+      "rejection_code": "conflicting_game_mapping",
+      "rejection_reason": "CFBD game conflicts with requested season/week/FBS classification",
+      "raw_record_sha256": "121a57a7d5545e6e8461f9f147df0796f79155600f6a8d9ad068c93a7ebffc7a",
+      "raw_record": "{\"attendance\":null,\"awayClassification\":\"fbs\",\"awayConference\":\"Sun Belt\",\"awayId\":2348,\"awayLineScores\":null,\"awayPoints\":null,\"awayPostgameElo\":null,\"awayPostgameWinProbability\":null,\"awayPregameElo\":1549,\"awayTeam\":\"Louisiana Tech\",\"completed\":false,\"conferenceGame\":false,\"excitementIndex\":null,\"highlights\":\"\",\"homeClassification\":\"fbs\",\"homeConference\":\"Sun Belt\",\"homeId\":290,\"homeLineScores\":null,\"homePoints\":null,\"homePostgameElo\":null,\"homePostgameWinProbability\":null,\"homePregameElo\":1723,\"homeTeam\":\"Georgia Southern\",\"id\":401869546,\"neutralSite\":false,\"notes\":\"Sun Belt Championship\",\"playoff\":null,\"season\":2026,\"seasonType\":\"regular\",\"startDate\":\"2026-12-05T00:00:00.000Z\",\"startTimeTBD\":false,\"venue\":\"Allen E. Paulson Stadium\",\"venueId\":3608,\"week\":14}",
+      "rejected_at": "2026-12-02T16:17:54.031300+00:00"
+    },
+    {
+      "id": 3,
+      "ingestion_run_id": 13,
+      "record_index": 2,
+      "provider_record_id": null,
+      "rejection_code": "conflicting_game_mapping",
+      "rejection_reason": "CFBD game conflicts with requested season/week/FBS classification",
+      "raw_record_sha256": "dc84a143fce7f74fda9d183247a57261d20e3207080598f37d64353d6e8eb762",
+      "raw_record": "{\"attendance\":null,\"awayClassification\":\"fbs\",\"awayConference\":\"Pac-12\",\"awayId\":21,\"awayLineScores\":null,\"awayPoints\":null,\"awayPostgameElo\":null,\"awayPostgameWinProbability\":null,\"awayPregameElo\":1342,\"awayTeam\":\"San Diego State\",\"completed\":false,\"conferenceGame\":false,\"excitementIndex\":null,\"highlights\":\"\",\"homeClassification\":\"fbs\",\"homeConference\":\"Pac-12\",\"homeId\":68,\"homeLineScores\":null,\"homePoints\":null,\"homePostgameElo\":null,\"homePostgameWinProbability\":null,\"homePregameElo\":1676,\"homeTeam\":\"Boise State\",\"id\":401869542,\"neutralSite\":false,\"notes\":\"Pac-12 Championship\",\"playoff\":null,\"season\":2026,\"seasonType\":\"regular\",\"startDate\":\"2026-12-05T01:00:00.000Z\",\"startTimeTBD\":false,\"venue\":\"Albertsons Stadium\",\"venueId\":3653,\"week\":14}",
+      "rejected_at": "2026-12-02T16:17:54.031300+00:00"
+    },
+    {
+      "id": 4,
+      "ingestion_run_id": 13,
+      "record_index": 3,
+      "provider_record_id": null,
+      "rejection_code": "conflicting_game_mapping",
+      "rejection_reason": "CFBD game conflicts with requested season/week/FBS classification",
+      "raw_record_sha256": "2df761d936f36b604b459121930bd3a0728df06d70af8620c56521cdbe48b2e9",
+      "raw_record": "{\"attendance\":null,\"awayClassification\":\"fbs\",\"awayConference\":\"Big 12\",\"awayId\":2641,\"awayLineScores\":null,\"awayPoints\":null,\"awayPostgameElo\":null,\"awayPostgameWinProbability\":null,\"awayPregameElo\":1890,\"awayTeam\":\"Texas Tech\",\"completed\":false,\"conferenceGame\":false,\"excitementIndex\":null,\"highlights\":\"\",\"homeClassification\":\"fbs\",\"homeConference\":\"Big 12\",\"homeId\":254,\"homeLineScores\":null,\"homePoints\":null,\"homePostgameElo\":null,\"homePostgameWinProbability\":null,\"homePregameElo\":1936,\"homeTeam\":\"Utah\",\"id\":401869533,\"neutralSite\":true,\"notes\":\"Edward Jones Big 12 Championship\",\"playoff\":null,\"season\":2026,\"seasonType\":\"regular\",\"startDate\":\"2026-12-05T01:00:00.000Z\",\"startTimeTBD\":false,\"venue\":\"AT&T Stadium\",\"venueId\":3687,\"week\":14}",
+      "rejected_at": "2026-12-02T16:17:54.031300+00:00"
+    },
+    {
+      "id": 5,
+      "ingestion_run_id": 13,
+      "record_index": 4,
+      "provider_record_id": null,
+      "rejection_code": "conflicting_game_mapping",
+      "rejection_reason": "CFBD game conflicts with requested season/week/FBS classification",
+      "raw_record_sha256": "015ee114f73514bd06cbb629d1567681cb475953137aa6e454fd948cc8e85782",
+      "raw_record": "{\"attendance\":null,\"awayClassification\":\"fbs\",\"awayConference\":\"Mountain West\",\"awayId\":2449,\"awayLineScores\":null,\"awayPoints\":null,\"awayPostgameElo\":null,\"awayPostgameWinProbability\":null,\"awayPregameElo\":null,\"awayTeam\":\"North Dakota State\",\"completed\":false,\"conferenceGame\":false,\"excitementIndex\":null,\"highlights\":\"\",\"homeClassification\":\"fbs\",\"homeConference\":\"Mountain West\",\"homeId\":167,\"homeLineScores\":null,\"homePoints\":null,\"homePostgameElo\":null,\"homePostgameWinProbability\":null,\"homePregameElo\":null,\"homeTeam\":\"New Mexico\",\"id\":401874049,\"neutralSite\":false,\"notes\":\"Mountain West Championship\",\"playoff\":null,\"season\":2026,\"seasonType\":\"regular\",\"startDate\":\"2026-12-05T02:00:00.000Z\",\"startTimeTBD\":false,\"venue\":\"University Stadium (NM)\",\"venueId\":3971,\"week\":14}",
+      "rejected_at": "2026-12-02T16:17:54.031300+00:00"
+    },
+    {
+      "id": 6,
+      "ingestion_run_id": 13,
+      "record_index": 5,
+      "provider_record_id": null,
+      "rejection_code": "conflicting_game_mapping",
+      "rejection_reason": "CFBD game conflicts with requested season/week/FBS classification",
+      "raw_record_sha256": "8e7e71efe7c2ac82ec57822a7736d0250ff00e643c0434005ca3dd57b413df26",
+      "raw_record": "{\"attendance\":null,\"awayClassification\":\"fbs\",\"awayConference\":\"Mid-American\",\"awayId\":2649,\"awayLineScores\":null,\"awayPoints\":null,\"awayPostgameElo\":null,\"awayPostgameWinProbability\":null,\"awayPregameElo\":1552,\"awayTeam\":\"Toledo\",\"completed\":false,\"conferenceGame\":false,\"excitementIndex\":null,\"highlights\":\"\",\"homeClassification\":\"fbs\",\"homeConference\":\"Mid-American\",\"homeId\":2084,\"homeLineScores\":null,\"homePoints\":null,\"homePostgameElo\":null,\"homePostgameWinProbability\":null,\"homePregameElo\":1399,\"homeTeam\":\"Buffalo\",\"id\":401869536,\"neutralSite\":true,\"notes\":\"MAC Championship\",\"playoff\":null,\"season\":2026,\"seasonType\":\"regular\",\"startDate\":\"2026-12-05T17:00:00.000Z\",\"startTimeTBD\":false,\"venue\":\"Ford Field\",\"venueId\":3727,\"week\":14}",
+      "rejected_at": "2026-12-02T16:17:54.031300+00:00"
+    },
+    {
+      "id": 7,
+      "ingestion_run_id": 13,
+      "record_index": 6,
+      "provider_record_id": null,
+      "rejection_code": "conflicting_game_mapping",
+      "rejection_reason": "CFBD game conflicts with requested season/week/FBS classification",
+      "raw_record_sha256": "5ee316823da587485203ee478aeed45cc55b65f577f75b2a4a37fa252931e6d4",
+      "raw_record": "{\"attendance\":null,\"awayClassification\":\"fbs\",\"awayConference\":\"ACC\",\"awayId\":154,\"awayLineScores\":null,\"awayPoints\":null,\"awayPostgameElo\":null,\"awayPostgameWinProbability\":null,\"awayPregameElo\":2016,\"awayTeam\":\"Wake Forest\",\"completed\":false,\"conferenceGame\":false,\"excitementIndex\":null,\"highlights\":\"\",\"homeClassification\":\"fbs\",\"homeConference\":\"ACC\",\"homeId\":2390,\"homeLineScores\":null,\"homePoints\":null,\"homePostgameElo\":null,\"homePostgameWinProbability\":null,\"homePregameElo\":1999,\"homeTeam\":\"Miami\",\"id\":401858318,\"neutralSite\":true,\"notes\":\"ACC Championship\",\"playoff\":null,\"season\":2026,\"seasonType\":\"regular\",\"startDate\":\"2026-12-05T17:00:00.000Z\",\"startTimeTBD\":false,\"venue\":\"Bank of America Stadium\",\"venueId\":3628,\"week\":14}",
+      "rejected_at": "2026-12-02T16:17:54.031300+00:00"
+    },
+    {
+      "id": 8,
+      "ingestion_run_id": 13,
+      "record_index": 7,
+      "provider_record_id": null,
+      "rejection_code": "conflicting_game_mapping",
+      "rejection_reason": "CFBD game conflicts with requested season/week/FBS classification",
+      "raw_record_sha256": "30dd3400bbdd28babec9ad3636bfb647ef7fb43fe020e51e825a4303881eda0d",
+      "raw_record": "{\"attendance\":null,\"awayClassification\":\"fcs\",\"awayConference\":\"SWAC\",\"awayId\":2010,\"awayLineScores\":null,\"awayPoints\":null,\"awayPostgameElo\":null,\"awayPostgameWinProbability\":null,\"awayPregameElo\":null,\"awayTeam\":\"Alabama A&M\",\"completed\":false,\"conferenceGame\":false,\"excitementIndex\":null,\"highlights\":\"\",\"homeClassification\":\"fcs\",\"homeConference\":\"SWAC\",\"homeId\":2504,\"homeLineScores\":null,\"homePoints\":null,\"homePostgameElo\":null,\"homePostgameWinProbability\":null,\"homePregameElo\":null,\"homeTeam\":\"Prairie View A&M\",\"id\":401872642,\"neutralSite\":false,\"notes\":\"SWAC Championship\",\"playoff\":null,\"season\":2026,\"seasonType\":\"regular\",\"startDate\":\"2026-12-05T19:00:00.000Z\",\"startTimeTBD\":false,\"venue\":\"Panther Stadium\",\"venueId\":5238,\"week\":14}",
+      "rejected_at": "2026-12-02T16:17:54.031300+00:00"
+    },
+    {
+      "id": 9,
+      "ingestion_run_id": 13,
+      "record_index": 8,
+      "provider_record_id": null,
+      "rejection_code": "conflicting_game_mapping",
+      "rejection_reason": "CFBD game conflicts with requested season/week/FBS classification",
+      "raw_record_sha256": "2307b7fe86a344948db19a7abe63fd7ad2080bba0675789191f2458cb7c1cb6b",
+      "raw_record": "{\"attendance\":null,\"awayClassification\":\"fbs\",\"awayConference\":\"SEC\",\"awayId\":251,\"awayLineScores\":null,\"awayPoints\":null,\"awayPostgameElo\":null,\"awayPostgameWinProbability\":null,\"awayPregameElo\":2017,\"awayTeam\":\"Texas\",\"completed\":false,\"conferenceGame\":false,\"excitementIndex\":null,\"highlights\":\"\",\"homeClassification\":\"fbs\",\"homeConference\":\"SEC\",\"homeId\":61,\"homeLineScores\":null,\"homePoints\":null,\"homePostgameElo\":null,\"homePostgameWinProbability\":null,\"homePregameElo\":2266,\"homeTeam\":\"Georgia\",\"id\":401869545,\"neutralSite\":true,\"notes\":\"SEC Championship\",\"playoff\":null,\"season\":2026,\"seasonType\":\"regular\",\"startDate\":\"2026-12-05T21:00:00.000Z\",\"startTimeTBD\":false,\"venue\":\"Mercedes-Benz Stadium\",\"venueId\":5348,\"week\":14}",
+      "rejected_at": "2026-12-02T16:17:54.031300+00:00"
+    },
+    {
+      "id": 10,
+      "ingestion_run_id": 13,
+      "record_index": 9,
+      "provider_record_id": null,
+      "rejection_code": "conflicting_game_mapping",
+      "rejection_reason": "CFBD game conflicts with requested season/week/FBS classification",
+      "raw_record_sha256": "70231898c7375d8beb4da57cfa837b25a9200434fcafdf6e4ea6cdff12f8bef9",
+      "raw_record": "{\"attendance\":null,\"awayClassification\":\"fbs\",\"awayConference\":\"American Athletic\",\"awayId\":249,\"awayLineScores\":null,\"awayPoints\":null,\"awayPostgameElo\":null,\"awayPostgameWinProbability\":null,\"awayPregameElo\":1615,\"awayTeam\":\"North Texas\",\"completed\":false,\"conferenceGame\":false,\"excitementIndex\":null,\"highlights\":\"\",\"homeClassification\":\"fbs\",\"homeConference\":\"American Athletic\",\"homeId\":2636,\"homeLineScores\":null,\"homePoints\":null,\"homePostgameElo\":null,\"homePostgameWinProbability\":null,\"homePregameElo\":1531,\"homeTeam\":\"UTSA\",\"id\":401869532,\"neutralSite\":false,\"notes\":\"American Championship\",\"playoff\":null,\"season\":2026,\"seasonType\":\"regular\",\"startDate\":\"2026-12-06T01:00:00.000Z\",\"startTimeTBD\":false,\"venue\":\"Alamodome\",\"venueId\":3604,\"week\":14}",
+      "rejected_at": "2026-12-02T16:17:54.031300+00:00"
+    },
+    {
+      "id": 11,
+      "ingestion_run_id": 13,
+      "record_index": 10,
+      "provider_record_id": null,
+      "rejection_code": "conflicting_game_mapping",
+      "rejection_reason": "CFBD game conflicts with requested season/week/FBS classification",
+      "raw_record_sha256": "ecd24d42b0cc157ea149b6a85e0d2cdbfae915e7faefce129c51eb9bd1e6e66e",
+      "raw_record": "{\"attendance\":null,\"awayClassification\":\"fbs\",\"awayConference\":\"Big Ten\",\"awayId\":26,\"awayLineScores\":null,\"awayPoints\":null,\"awayPostgameElo\":null,\"awayPostgameWinProbability\":null,\"awayPregameElo\":2052,\"awayTeam\":\"UCLA\",\"completed\":false,\"conferenceGame\":false,\"excitementIndex\":null,\"highlights\":\"\",\"homeClassification\":\"fbs\",\"homeConference\":\"Big Ten\",\"homeId\":84,\"homeLineScores\":null,\"homePoints\":null,\"homePostgameElo\":null,\"homePostgameWinProbability\":null,\"homePregameElo\":1657,\"homeTeam\":\"Indiana\",\"id\":401869534,\"neutralSite\":true,\"notes\":\"Big Ten Championship\",\"playoff\":null,\"season\":2026,\"seasonType\":\"regular\",\"startDate\":\"2026-12-06T01:00:00.000Z\",\"startTimeTBD\":false,\"venue\":\"Lucas Oil Stadium\",\"venueId\":3812,\"week\":14}",
+      "rejected_at": "2026-12-02T16:17:54.031300+00:00"
+    }
+  ]
+}

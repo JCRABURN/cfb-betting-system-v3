@@ -1,0 +1,53 @@
+{
+  "adjustment_policy": "production-adjustment-v1",
+  "ats": {
+    "code_commit_sha": "3338514e4be034c1e61f5ec5bfc46032f231301d",
+    "configuration": "walk-forward-prior-seasons-v1",
+    "data_snapshot_sha256": "b42470bb501d71383e7a4ddc85d63a756b754284fe3b624fbf37de1ce3707a23",
+    "feature_schema": "epa-differential-v1",
+    "name": "epa_only",
+    "version": "epa-only-linear-v1"
+  },
+  "ats_confidence_policy": "production-confidence-v1",
+  "ats_ranking_policy": "production-ranking-v1",
+  "ats_selection_policy": "production-selection-v1",
+  "ats_shadow_probability_policy": "ats-shadow-conservative-v1",
+  "ats_shadow_uncertainty_artifact_sha256": "2c372640d867a6a365523856a0643237e4c922f7c4f17b42787cb8d9578b9d0c",
+  "ats_shadow_uncertainty_policy": "epa-oos-predictive-uncertainty-v1",
+  "ats_training_seasons": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "ats_uncertainty_policy": "main-policy-null-uncertainty",
+  "code_commit_sha": "3338514e4be034c1e61f5ec5bfc46032f231301d",
+  "contest_key": "splashsports-cfb-2026-w14",
+  "execution_database_sha256": "18b6afd1f1b493169b8c236b642acb6376588effb23d7fb588f2ca8a47710d1d",
+  "generated_at_utc": "2026-12-02T16:20:08.562441+00:00",
+  "locked_line_snapshot_sha256": "553f36d9c1131a59ac9320d66deea83ba26ba40b7a999b8d77e88e50d8949190",
+  "locked_source_csv_sha256": "0a6cfe6fe94bdfce6dbc00768d1fe9bc22dd0e67e70106e562f70cdcb011e707",
+  "manual_adjustment_count": 0,
+  "missing_feature_games": {
+    "401872642": "missing_point_in_time_epa;FCS_OUTSIDE_PROVIDER_ADVANCED_COVERAGE"
+  },
+  "official_publication_status": "NOT_PUBLISHED;LOCAL_GOVERNED_DRAFT",
+  "policy_configuration_sha256": "7e1eaa873e6a2f122bdca3366f3f65422096c8d8b1c5a60d5ba529dca157273b",
+  "season": 2026,
+  "source_database_sha256": "09d0bcda684356001bacf8bc9e42939add56b053f405564d9be924e39c0cf842",
+  "totals": {
+    "code_commit_sha": "3338514e4be034c1e61f5ec5bfc46032f231301d",
+    "configuration": "weekly-rolling-origin-component-ridge-v1",
+    "data_snapshot_sha256": "b8e48027c2bb7274b0d2aee313a1dd8e66736f8ff586e6cf5f9d195b54ff9fcf",
+    "feature_schema": "pit-epa-levels-v1",
+    "name": "pit_epa_component_total_linear",
+    "version": "pit-epa-component-total-linear-v1"
+  },
+  "totals_and_unified_status": "SHADOW_NOT_PRODUCTION_ELIGIBLE",
+  "totals_reliability_policy": "total-reliability-v1",
+  "unified_shadow_policy": "unified-shadow-top-five-v1",
+  "week": 14
+}

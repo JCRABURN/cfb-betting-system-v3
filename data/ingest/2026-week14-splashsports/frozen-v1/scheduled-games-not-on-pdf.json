@@ -1,0 +1,178 @@
+[
+  {
+    "away": "Central Missouri",
+    "classification": "ii_vs_ii",
+    "game_id": 401935693,
+    "home": "Southeastern Oklahoma State",
+    "kickoff_utc": "2026-12-05T17:00:00.000Z",
+    "status": "NOT_DISPLAYED_ON_ORIGINAL_11_GAME_PDF_NO_CONTEST_LINE"
+  },
+  {
+    "away": "Springfield",
+    "classification": "iii_vs_iii",
+    "game_id": 401937280,
+    "home": "Endicott",
+    "kickoff_utc": "2026-12-05T17:00:00.000Z",
+    "status": "NOT_DISPLAYED_ON_ORIGINAL_11_GAME_PDF_NO_CONTEST_LINE"
+  },
+  {
+    "away": "North Dakota",
+    "classification": "fcs_vs_fcs",
+    "game_id": 401934104,
+    "home": "Mercer",
+    "kickoff_utc": "2026-12-05T17:00:00.000Z",
+    "status": "NOT_DISPLAYED_ON_ORIGINAL_11_GAME_PDF_NO_CONTEST_LINE"
+  },
+  {
+    "away": "Tennessee Tech",
+    "classification": "fcs_vs_fcs",
+    "game_id": 401934110,
+    "home": "Youngstown State",
+    "kickoff_utc": "2026-12-05T17:00:00.000Z",
+    "status": "NOT_DISPLAYED_ON_ORIGINAL_11_GAME_PDF_NO_CONTEST_LINE"
+  },
+  {
+    "away": "Merchant Marine",
+    "classification": "iii_vs_iii",
+    "game_id": 401937273,
+    "home": "SUNY Cortland",
+    "kickoff_utc": "2026-12-05T17:00:00.000Z",
+    "status": "NOT_DISPLAYED_ON_ORIGINAL_11_GAME_PDF_NO_CONTEST_LINE"
+  },
+  {
+    "away": "Utica",
+    "classification": "iii_vs_iii",
+    "game_id": 401937275,
+    "home": "Baldwin Wallace",
+    "kickoff_utc": "2026-12-05T17:00:00.000Z",
+    "status": "NOT_DISPLAYED_ON_ORIGINAL_11_GAME_PDF_NO_CONTEST_LINE"
+  },
+  {
+    "away": "DePauw",
+    "classification": "iii_vs_iii",
+    "game_id": 401937276,
+    "home": "Saint John's (MN)",
+    "kickoff_utc": "2026-12-05T18:00:00.000Z",
+    "status": "NOT_DISPLAYED_ON_ORIGINAL_11_GAME_PDF_NO_CONTEST_LINE"
+  },
+  {
+    "away": "Mary Hardin Baylor",
+    "classification": "iii_vs_iii",
+    "game_id": 401937278,
+    "home": "Wisconsin Whitewater",
+    "kickoff_utc": "2026-12-05T18:00:00.000Z",
+    "status": "NOT_DISPLAYED_ON_ORIGINAL_11_GAME_PDF_NO_CONTEST_LINE"
+  },
+  {
+    "away": "Hardin Simmons",
+    "classification": "iii_vs_iii",
+    "game_id": 401937274,
+    "home": "Wisconsin Platteville",
+    "kickoff_utc": "2026-12-05T18:00:00.000Z",
+    "status": "NOT_DISPLAYED_ON_ORIGINAL_11_GAME_PDF_NO_CONTEST_LINE"
+  },
+  {
+    "away": "Kutztown",
+    "classification": "ii_vs_ii",
+    "game_id": 401937293,
+    "home": "Slippery Rock",
+    "kickoff_utc": "2026-12-05T18:00:00.000Z",
+    "status": "NOT_DISPLAYED_ON_ORIGINAL_11_GAME_PDF_NO_CONTEST_LINE"
+  },
+  {
+    "away": "Michigan Tech",
+    "classification": "ii_vs_ii",
+    "game_id": 401937294,
+    "home": "Ferris State",
+    "kickoff_utc": "2026-12-05T18:00:00.000Z",
+    "status": "NOT_DISPLAYED_ON_ORIGINAL_11_GAME_PDF_NO_CONTEST_LINE"
+  },
+  {
+    "away": "Christopher Newport",
+    "classification": "iii_vs_iii",
+    "game_id": 401937277,
+    "home": "Wheaton (IL)",
+    "kickoff_utc": "2026-12-05T18:00:00.000Z",
+    "status": "NOT_DISPLAYED_ON_ORIGINAL_11_GAME_PDF_NO_CONTEST_LINE"
+  },
+  {
+    "away": "Carson Newman",
+    "classification": "ii_vs_ii",
+    "game_id": 401937295,
+    "home": "UNC Pembroke",
+    "kickoff_utc": "2026-12-05T18:00:00.000Z",
+    "status": "NOT_DISPLAYED_ON_ORIGINAL_11_GAME_PDF_NO_CONTEST_LINE"
+  },
+  {
+    "away": "Austin Peay",
+    "classification": "fcs_vs_fcs",
+    "game_id": 401934108,
+    "home": "Lamar",
+    "kickoff_utc": "2026-12-05T19:00:00.000Z",
+    "status": "NOT_DISPLAYED_ON_ORIGINAL_11_GAME_PDF_NO_CONTEST_LINE"
+  },
+  {
+    "away": "Lehigh",
+    "classification": "fcs_vs_fcs",
+    "game_id": 401934109,
+    "home": "Stephen F. Austin",
+    "kickoff_utc": "2026-12-05T19:00:00.000Z",
+    "status": "NOT_DISPLAYED_ON_ORIGINAL_11_GAME_PDF_NO_CONTEST_LINE"
+  },
+  {
+    "away": "Chadron State",
+    "classification": "ii_vs_ii",
+    "game_id": 401935694,
+    "home": "Northeastern State",
+    "kickoff_utc": "2026-12-05T19:00:00.000Z",
+    "status": "NOT_DISPLAYED_ON_ORIGINAL_11_GAME_PDF_NO_CONTEST_LINE"
+  },
+  {
+    "away": "Harvard",
+    "classification": "fcs_vs_fcs",
+    "game_id": 401934105,
+    "home": "Montana State",
+    "kickoff_utc": "2026-12-05T20:00:00.000Z",
+    "status": "NOT_DISPLAYED_ON_ORIGINAL_11_GAME_PDF_NO_CONTEST_LINE"
+  },
+  {
+    "away": "Harding",
+    "classification": "ii_vs_ii",
+    "game_id": 401937297,
+    "home": "CSU Pueblo",
+    "kickoff_utc": "2026-12-05T20:00:00.000Z",
+    "status": "NOT_DISPLAYED_ON_ORIGINAL_11_GAME_PDF_NO_CONTEST_LINE"
+  },
+  {
+    "away": "Wartburg",
+    "classification": "iii_vs_iii",
+    "game_id": 401937279,
+    "home": "Linfield",
+    "kickoff_utc": "2026-12-05T20:00:00.000Z",
+    "status": "NOT_DISPLAYED_ON_ORIGINAL_11_GAME_PDF_NO_CONTEST_LINE"
+  },
+  {
+    "away": "Weber State",
+    "classification": "fcs_vs_fcs",
+    "game_id": 401934107,
+    "home": "South Dakota State",
+    "kickoff_utc": "2026-12-05T20:00:00.000Z",
+    "status": "NOT_DISPLAYED_ON_ORIGINAL_11_GAME_PDF_NO_CONTEST_LINE"
+  },
+  {
+    "away": "Montana",
+    "classification": "fcs_vs_fcs",
+    "game_id": 401934106,
+    "home": "Tarleton State",
+    "kickoff_utc": "2026-12-05T21:00:00.000Z",
+    "status": "NOT_DISPLAYED_ON_ORIGINAL_11_GAME_PDF_NO_CONTEST_LINE"
+  },
+  {
+    "away": "Northern Arizona",
+    "classification": "fcs_vs_fcs",
+    "game_id": 401934103,
+    "home": "South Dakota",
+    "kickoff_utc": "2026-12-06T03:00:00.000Z",
+    "status": "NOT_DISPLAYED_ON_ORIGINAL_11_GAME_PDF_NO_CONTEST_LINE"
+  }
+]

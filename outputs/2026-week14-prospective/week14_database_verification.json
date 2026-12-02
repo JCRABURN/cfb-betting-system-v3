@@ -1,0 +1,55 @@
+{
+  "execution_database_sha256": "18b6afd1f1b493169b8c236b642acb6376588effb23d7fb588f2ca8a47710d1d",
+  "foreign_key_violations": 0,
+  "integrity": "ok",
+  "original_rows_changed": 0,
+  "source_database_sha256": "09d0bcda684356001bacf8bc9e42939add56b053f405564d9be924e39c0cf842",
+  "status": "PASS",
+  "tables": {
+    "betting_lines": {
+      "after": 26535,
+      "before": 26535,
+      "original_rows_changed": 0
+    },
+    "games": {
+      "after": 5775,
+      "before": 5051,
+      "original_rows_changed": 0
+    },
+    "ingestion_runs": {
+      "after": 37,
+      "before": 37,
+      "original_rows_changed": 0
+    },
+    "injuries": {
+      "after": 0,
+      "before": 0,
+      "original_rows_changed": 0
+    },
+    "picks": {
+      "after": 22,
+      "before": 22,
+      "original_rows_changed": 0
+    },
+    "supplemental_game_dates": {
+      "after": 204,
+      "before": 204,
+      "original_rows_changed": 0
+    },
+    "team_game_stats": {
+      "after": 16101,
+      "before": 14721,
+      "original_rows_changed": 0
+    },
+    "teams": {
+      "after": 140,
+      "before": 136,
+      "original_rows_changed": 0
+    },
+    "weather": {
+      "after": 0,
+      "before": 0,
+      "original_rows_changed": 0
+    }
+  }
+}
