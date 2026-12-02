@@ -19,6 +19,7 @@ from scripts import prepare_week14_source as source
 from scripts.prepare_week11_readiness import read_payload, serialized, timestamp, unique
 from scripts.run_week11_execution import prior_stats
 from scripts.run_week6_execution import ingest
+from scripts.week14_contest_parser import Week14ContestGamesParser
 
 ROOT = source.ROOT
 OUT = ROOT/'outputs/2026-week14-prospective'
@@ -118,7 +119,7 @@ def run(database: Path, capture: Path, output: Path = OUT) -> dict:
         if week<14 and any(not g['completed'] or timestamp(g['startDate'])>=now for g in batch):
             raise ValueError('prior week incomplete or future outcome')
         ingestions.append(ingest(conn,OUT,batch,name=f'cfbd-week{week}-games',item=adapter(records['cfbd-games-all']),
-                                 parameters={'year':2026,'week':week,'classification':'source_contest_all' if week==14 else 'fbs'},parser=CfbdGamesParser(),writer=_write_games))
+                                 parameters={'year':2026,'week':week,'classification':'source_contest_all' if week==14 else 'fbs'},parser=Week14ContestGamesParser() if week==14 else CfbdGamesParser(),writer=_write_games))
     for week,values,item in stats:
         ingestions.append(ingest(conn,OUT,values,name=f'cfbd-week{week}-advanced',item=item,
                                  parameters={'year':2026,'endWeek':week,'excludeGarbageTime':'true'},parser=CfbdTeamStatsParser(),writer=_write_team_stats))

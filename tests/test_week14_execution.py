@@ -41,3 +41,18 @@ def test_unexpected_fbs_feature_loss_rejected(monkeypatch):
 def test_no_output_overwrite(tmp_path):
     (tmp_path/'week14_ats_full_card.csv').write_text('prior')
     with pytest.raises(FileExistsError):require_new_card_outputs(tmp_path)
+
+
+@pytest.mark.parametrize('classification',['fbs','fcs'])
+def test_mixed_contest_parser_replay(classification):
+    from scripts.week14_contest_parser import Week14ContestGamesParser
+    from ingestion import CanonicalTeamResolver, IngestionRequest
+    data=fixture_schedule();r=data['cfbd-games-all'][7]
+    r['homeClassification']=r['awayClassification']=classification
+    request=IngestionRequest(provider='collegefootballdata',endpoint='fixture://games',request_parameters={'year':2026,'week':14,'classification':'source_contest_all'},requested_at=datetime(2026,12,2,tzinfo=timezone.utc),parser_version=Week14ContestGamesParser.version,raw_payload_reference='fixture',data_type='game_status')
+    resolver=CanonicalTeamResolver([t['school'] for t in data['cfbd-all-teams']])
+    result=Week14ContestGamesParser().parse(None,resolver,'collegefootballdata',request,0,r)
+    assert result.game_id==8 and result.home_points is None
+    for key,value in [('week',13),('homeClassification','ii'),('homePoints',7)]:
+        changed=dict(r);changed[key]=value
+        with pytest.raises(ValueError):Week14ContestGamesParser().parse(None,resolver,'collegefootballdata',request,0,changed)
