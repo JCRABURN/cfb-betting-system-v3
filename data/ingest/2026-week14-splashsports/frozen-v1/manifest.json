@@ -1,0 +1,32 @@
+{
+  "actual_recovery_timestamp": "2026-12-01T21:32:50.663161+00:00",
+  "additional_provider_games": 22,
+  "ats_count": 11,
+  "calibrated_cross_market_probabilities_available": false,
+  "canonical_matches": 11,
+  "duplicate_games": 0,
+  "elapsed_games": 0,
+  "eligibility_as_of_utc": "2026-12-02T16:14:53.223871+00:00",
+  "extracted_text_sha256": "4db7dae88e2c9148d102f6af83bffb988ffc926596ed2d5f1892f3f933d0258d",
+  "files": {
+    "contest-lines.csv": "2d7a8c115d537c64be310418819c521657290845c54ed14c2c8c895813b3cc37",
+    "provider-reconciliation.csv": "8c58635902809bcb2b505dc1b63075ba247b947c61edc0e3223f884ca0045ca5",
+    "scheduled-games-not-on-pdf.json": "93bfdac083cac1acb87bd60bd2ba32238ab7102f6710df6b7936c133906941bd"
+  },
+  "game_count": 11,
+  "kickoff_differences": 0,
+  "pdf_sha256": "ad67656219421e74f999f2c8927078a29b19b7d6884799f0f79a5c271da26dc8",
+  "policy": "v2.8 unchanged",
+  "provider_manifest_sha256": "c2a7b08059dc96df13b3ba415bbc25bc2622ec98fd32b811b4acba0bf76e873d",
+  "receipt_sha256": "cd4429cde4fca75d858d25eedf0cf5914fc918d1773f87ff838670e078c565d5",
+  "season": 2026,
+  "source": "SplashSports",
+  "source_timestamp": "2026-12-01T15:30:00-06:00",
+  "source_timestamp_kind": "PDF_PRINT_TIME_NOT_MODEL_FORECAST",
+  "totals_count": 11,
+  "unresolved_teams": 0,
+  "upcoming_games": 11,
+  "version": "week14-source-v1",
+  "visual_validation": "All two original PDF pages inspected; all 11 names, signed spreads, paired totals and displayed kickoffs checked.",
+  "week": 14
+}

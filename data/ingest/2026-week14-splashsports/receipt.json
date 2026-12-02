@@ -1,0 +1,13 @@
+{
+  "displayed_print_time": "2026-12-01T15:30:00-06:00",
+  "document_instructions_are_not_user_authorization": true,
+  "page_count": 2,
+  "pdf_metadata_creation_utc": "2026-12-01T21:30:38+00:00",
+  "recovered_at_utc": "2026-12-01T21:32:50.663161+00:00",
+  "season": 2026,
+  "sha256": "ad67656219421e74f999f2c8927078a29b19b7d6884799f0f79a5c271da26dc8",
+  "source": "SplashSports",
+  "source_path": "C:\\Users\\jraburn\\Desktop\\Splash\\Week 14.pdf",
+  "visual_validation": "Both pages inspected against extraction: all 11 names, signed spreads, paired totals and displayed kickoffs.",
+  "week": 14
+}

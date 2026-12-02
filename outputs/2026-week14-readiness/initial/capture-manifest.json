@@ -1,0 +1,112 @@
+{
+  "capture_code_sha256_lf": "f0b7cddee8c78decce58c432a77a72be097d60e0c845d6b95ade85c7c7a111dd",
+  "captured_at_utc": "2026-12-02T16:10:26.144345+00:00",
+  "contest_lines_locked": false,
+  "feature_cutoff": {
+    "end_week": 13,
+    "season": 2026
+  },
+  "governing_policy": "Master Prompt v2.8",
+  "market_prices_are_contest_lines": false,
+  "note": "Schedule coverage includes every game involving an FBS team, including FCS opponents. Retrieval time is not a market quote timestamp. No target-game results may enter prediction features.",
+  "owner_screenshots_received": false,
+  "policy_changed": false,
+  "predictions_generated": false,
+  "records": [
+    {
+      "endpoint": "https://api.collegefootballdata.com/games",
+      "http_status": 200,
+      "name": "cfbd-games-all",
+      "parameters": {
+        "seasonType": "regular",
+        "year": 2026
+      },
+      "path": "cfbd-games-all.json.gz",
+      "raw_bytes": 2907745,
+      "raw_sha256": "3b0feffb12c8c55cdd8d1d9dccae1e4e7ef5906fa6652d46cf731e3d2554bad0",
+      "received_at_utc": "2026-12-02T16:10:12.026292+00:00",
+      "records": 3793,
+      "requested_at_utc": "2026-12-02T16:10:09.357988+00:00",
+      "resolved_url": "https://api.collegefootballdata.com/games?year=2026&seasonType=regular",
+      "status": "CAPTURED",
+      "stored_sha256": "f89b16cff00a658b8813c1191a3e772cf80bd8e2e84320d5f4c137f1f0285c29"
+    },
+    {
+      "endpoint": "https://api.collegefootballdata.com/teams/fbs",
+      "http_status": 200,
+      "name": "cfbd-fbs-teams",
+      "parameters": {
+        "year": 2026
+      },
+      "path": "cfbd-fbs-teams.json.gz",
+      "raw_bytes": 202966,
+      "raw_sha256": "15611e4d36965423f96b01f58fbe1ea9de04f88c2909a490ddbfcab4511ea2c2",
+      "received_at_utc": "2026-12-02T16:10:11.458746+00:00",
+      "records": 138,
+      "requested_at_utc": "2026-12-02T16:10:09.357988+00:00",
+      "resolved_url": "https://api.collegefootballdata.com/teams/fbs?year=2026",
+      "status": "CAPTURED",
+      "stored_sha256": "0852e9210f0eeb3c5d8d8e9b6281b4e7b62b98d381cf5f2c36af9658b071dbcd"
+    },
+    {
+      "endpoint": "https://api.collegefootballdata.com/teams",
+      "http_status": 200,
+      "name": "cfbd-all-teams",
+      "parameters": {},
+      "path": "cfbd-all-teams.json.gz",
+      "raw_bytes": 1518718,
+      "raw_sha256": "a6fd028e98f7fe0ecdce306a971c911e601dedae3d0602618959244f5702a8f3",
+      "received_at_utc": "2026-12-02T16:10:11.560639+00:00",
+      "records": 1933,
+      "requested_at_utc": "2026-12-02T16:10:09.358988+00:00",
+      "resolved_url": "https://api.collegefootballdata.com/teams",
+      "status": "CAPTURED",
+      "stored_sha256": "b7362b39ec76de0ab11ca8a28927e61daf5b785d58e887dd12b5cd20cd26c86c"
+    },
+    {
+      "endpoint": "https://api.collegefootballdata.com/stats/season/advanced",
+      "http_status": 200,
+      "name": "cfbd-prior-season-advanced",
+      "parameters": {
+        "endWeek": 13,
+        "excludeGarbageTime": "true",
+        "year": 2026
+      },
+      "path": "cfbd-prior-season-advanced.json.gz",
+      "raw_bytes": 341639,
+      "raw_sha256": "4185694c9ceb2db25a22583f37bb1db76c15eae50d19430fdbb51110775c5c4a",
+      "received_at_utc": "2026-12-02T16:10:26.128182+00:00",
+      "records": 138,
+      "requested_at_utc": "2026-12-02T16:10:09.358988+00:00",
+      "resolved_url": "https://api.collegefootballdata.com/stats/season/advanced?year=2026&endWeek=13&excludeGarbageTime=true",
+      "status": "CAPTURED",
+      "stored_sha256": "049a012fd464e3045760972381ea68b35b8c6b1863f70844eadff6675adb3434"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard",
+      "http_status": 200,
+      "name": "espn-schedule",
+      "parameters": {
+        "groups": 80,
+        "limit": 300,
+        "seasontype": 2,
+        "week": 14,
+        "year": 2026
+      },
+      "path": "espn-schedule.json.gz",
+      "raw_bytes": 192750,
+      "raw_sha256": "64d4cd5f724f8dd0206083891f62bd286ec5739be263a74d22c06fc27ac732fe",
+      "received_at_utc": "2026-12-02T16:10:11.979032+00:00",
+      "records": null,
+      "requested_at_utc": "2026-12-02T16:10:11.460881+00:00",
+      "resolved_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?year=2026&week=14&seasontype=2&groups=80&limit=300",
+      "status": "CAPTURED",
+      "stored_sha256": "f02ecde1acbf0ca502fc2d8bf97190fb1cbb8ed0ae3e90067d141a6632422183"
+    }
+  ],
+  "season": 2026,
+  "source_commit": "217600fe1445edc7c0f2a51c04246e5ba38ea0cb",
+  "status": "CAPTURED_REQUIRES_RECONCILIATION",
+  "version": "week14-readiness-capture-v1",
+  "week": 14
+}
