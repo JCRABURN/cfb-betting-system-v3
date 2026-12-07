@@ -1,0 +1,721 @@
+{
+  "active_policy_changed": false,
+  "confidence_counts": {
+    "ATS": {
+      "1": 11
+    },
+    "TOTAL": {
+      "1": 3,
+      "2": 4,
+      "3": 2,
+      "4": 1
+    }
+  },
+  "contest_fallbacks_graded": 1,
+  "evaluated_card": "LOCAL_DRAFT_NOT_SUBMITTED",
+  "forecasts_graded": 20,
+  "graded_games": 11,
+  "hook_counts": {
+    "LOSING_HOOK": 1,
+    "NOT_APPLICABLE": 20
+  },
+  "ingestion": [
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard",
+      "name": "espn-scoreboard",
+      "parameters": {
+        "groups": 80,
+        "limit": 300,
+        "seasontype": 2,
+        "week": 14,
+        "year": 2026
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "9e8b9998ab332cea65f0f7c0ddfe1bcbe189493109d379db4a04f106c5c3c975",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-12-07T19:22:59.388047+00:00",
+      "rows_accepted": 10,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 10,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard",
+      "name": "espn-fcs-scoreboard",
+      "parameters": {
+        "groups": 81,
+        "limit": 300,
+        "seasontype": 2,
+        "week": 14,
+        "year": 2026
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "57edb2dff6c3fde4db52500e0ecab9f3e07f1691f09e889899ea99e1acb038f6",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-12-07T19:22:59.390051+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 8,
+      "rows_received": 9,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401858318",
+      "parameters": {
+        "event": "401858318"
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "d40ed4ece40355878bd54837b62308c11e83e1d9ec84fee5eb2396fefd544da0",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-12-07T19:22:59.392046+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401869532",
+      "parameters": {
+        "event": "401869532"
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "e3f2ff929d0748ee948ccb403e981b5facf8c4a1b0b8e20b8068a89839eeb0e1",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-12-07T19:22:59.394047+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401869533",
+      "parameters": {
+        "event": "401869533"
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "28870aeb2af1da416343c061b21a386c949037ffaf5d19885b60b4e086df7cc9",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-12-07T19:22:59.394974+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401869534",
+      "parameters": {
+        "event": "401869534"
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "676a10e9fa79fa408b8962ae27b4bcbc0eae6e3dc57a0aabe5136f81ef3be71a",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-12-07T19:22:59.394974+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401869535",
+      "parameters": {
+        "event": "401869535"
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "e36dc66a75f6cbbed2bfabc368c6bc4a40788d4afddf8c8f53e7acf94128b98b",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-12-07T19:22:59.799438+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401869536",
+      "parameters": {
+        "event": "401869536"
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "ea4248eaa2092e6d1c41823c299ed80110ab1e76cfcb958ec9b351e07a6515c5",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-12-07T19:22:59.803438+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401869542",
+      "parameters": {
+        "event": "401869542"
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "e09285d713af908f7f0a915a36c09f54009adeec09a6a59e8d6c596e650b3077",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-12-07T19:22:59.810587+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401869545",
+      "parameters": {
+        "event": "401869545"
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "f1a67f3aa770c3a148ea7834ec0cec71c09f0d9dbe142c52e8a0d9614919ba56",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-12-07T19:22:59.824171+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401869546",
+      "parameters": {
+        "event": "401869546"
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "a08adcc667233de9b42cf76435e33e82502865a781ef210123320e72a15e8641",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-12-07T19:22:59.844176+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401872642",
+      "parameters": {
+        "event": "401872642"
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "91a762ca8581d3f6166df5d85b33c77bcfbeec39ed5abfa0270c7fec62b0720d",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-12-07T19:22:59.851185+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "name": "espn-401874049",
+      "parameters": {
+        "event": "401874049"
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "provider": "ESPN",
+      "raw_sha256": "9525235c523bd07e182fae32bbc49ebc73ff27dcde2444667714ea7305d2b5a4",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-12-07T19:23:00.018399+00:00",
+      "rows_accepted": 1,
+      "rows_excluded_outside_contest": 0,
+      "rows_received": 1,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://api.collegefootballdata.com/games",
+      "name": "cfbd-games",
+      "parameters": {
+        "seasonType": "regular",
+        "week": 14,
+        "year": 2026
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "provider": "CFBD",
+      "raw_sha256": "aa1bd3375ade55799cfa74e05d334f35b644c9dc3bdf4c2f5ba90a91adfd3194",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-12-07T19:23:00.037922+00:00",
+      "rows_accepted": 11,
+      "rows_excluded_outside_contest": 22,
+      "rows_received": 33,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://api.collegefootballdata.com/games/teams",
+      "name": "cfbd-team-stats",
+      "parameters": {
+        "seasonType": "regular",
+        "week": 14,
+        "year": 2026
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "provider": "CFBD",
+      "raw_sha256": "a69a9dac77b19ab6e26bf4fb45b23c1773d13ebd0abac815de3aa7a6c6c2884c",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-12-07T19:23:00.042391+00:00",
+      "rows_accepted": 11,
+      "rows_excluded_outside_contest": 8,
+      "rows_received": 19,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://api.collegefootballdata.com/games/players",
+      "name": "cfbd-player-stats",
+      "parameters": {
+        "seasonType": "regular",
+        "week": 14,
+        "year": 2026
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "provider": "CFBD",
+      "raw_sha256": "4ce505c32e21d13e40fd1e0b1c3fe7e426dbea22bc410444a8fb1a826947e572",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-12-07T19:23:00.057321+00:00",
+      "rows_accepted": 11,
+      "rows_excluded_outside_contest": 8,
+      "rows_received": 19,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://api.collegefootballdata.com/stats/game/advanced",
+      "name": "cfbd-advanced",
+      "parameters": {
+        "excludeGarbageTime": "false",
+        "seasonType": "regular",
+        "week": 14,
+        "year": 2026
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "provider": "CFBD",
+      "raw_sha256": "8badb805d1eeb0986d650cf73c294a39b4199e66ddc55c016e3819912cdfd1cb",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-12-07T19:23:00.092097+00:00",
+      "rows_accepted": 22,
+      "rows_excluded_outside_contest": 16,
+      "rows_received": 38,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://api.collegefootballdata.com/drives",
+      "name": "cfbd-drives",
+      "parameters": {
+        "seasonType": "regular",
+        "week": 14,
+        "year": 2026
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "provider": "CFBD",
+      "raw_sha256": "f6262731397d0650842c49b716d5ee8889084f4d68a290c86cc7382d6ccf457b",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-12-07T19:23:00.106208+00:00",
+      "rows_accepted": 268,
+      "rows_excluded_outside_contest": 177,
+      "rows_received": 445,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://api.collegefootballdata.com/plays",
+      "name": "cfbd-plays",
+      "parameters": {
+        "seasonType": "regular",
+        "week": 14,
+        "year": 2026
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "provider": "CFBD",
+      "raw_sha256": "a72ec24fa1596908d2df395448aa2c471886cd1d5b970590ff2b10dd07f5708d",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-12-07T19:23:00.272880+00:00",
+      "rows_accepted": 2010,
+      "rows_excluded_outside_contest": 1381,
+      "rows_received": 3391,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    },
+    {
+      "endpoint": "https://api.collegefootballdata.com/lines",
+      "name": "cfbd-lines",
+      "parameters": {
+        "seasonType": "regular",
+        "week": 14,
+        "year": 2026
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "provider": "CFBD",
+      "raw_sha256": "f73872597f057d2064f904ad9277d86d825e0c84a518786e4f84409f014f2476",
+      "rejection_reasons": [],
+      "requested_at_utc": "2026-12-07T19:23:00.378702+00:00",
+      "rows_accepted": 11,
+      "rows_excluded_outside_contest": 8,
+      "rows_received": 19,
+      "rows_rejected": 0,
+      "scope": "POSTGAME_ONLY_NO_FORECAST_INGESTION",
+      "status": "RECONCILED"
+    }
+  ],
+  "limitations": [
+    "No timestamp-qualified closing lines or CLV.",
+    "No actual contest submission or wager history supplied.",
+    "ATS confidence is the unchanged constant floor; research scores are unvalidated.",
+    "No causal personnel/weather/motivation attribution; no policy promotion.",
+    "Week14-only diagnostics; this audit does not claim a complete season ledger.",
+    "FCS scoring progression contradictory; late-cover status unverifiable."
+  ],
+  "manual_adjustments": 0,
+  "market_observations": 21,
+  "model_metadata": {
+    "adjustment_policy": "production-adjustment-v1",
+    "ats": {
+      "code_commit_sha": "3338514e4be034c1e61f5ec5bfc46032f231301d",
+      "configuration": "walk-forward-prior-seasons-v1",
+      "data_snapshot_sha256": "b42470bb501d71383e7a4ddc85d63a756b754284fe3b624fbf37de1ce3707a23",
+      "feature_schema": "epa-differential-v1",
+      "name": "epa_only",
+      "version": "epa-only-linear-v1"
+    },
+    "ats_confidence_policy": "production-confidence-v1",
+    "ats_ranking_policy": "production-ranking-v1",
+    "ats_selection_policy": "production-selection-v1",
+    "ats_shadow_probability_policy": "ats-shadow-conservative-v1",
+    "ats_shadow_uncertainty_artifact_sha256": "2c372640d867a6a365523856a0643237e4c922f7c4f17b42787cb8d9578b9d0c",
+    "ats_shadow_uncertainty_policy": "epa-oos-predictive-uncertainty-v1",
+    "ats_training_seasons": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "ats_uncertainty_policy": "main-policy-null-uncertainty",
+    "code_commit_sha": "3338514e4be034c1e61f5ec5bfc46032f231301d",
+    "contest_key": "splashsports-cfb-2026-w14",
+    "execution_database_sha256": "18b6afd1f1b493169b8c236b642acb6376588effb23d7fb588f2ca8a47710d1d",
+    "generated_at_utc": "2026-12-02T16:20:08.562441+00:00",
+    "locked_line_snapshot_sha256": "553f36d9c1131a59ac9320d66deea83ba26ba40b7a999b8d77e88e50d8949190",
+    "locked_source_csv_sha256": "0a6cfe6fe94bdfce6dbc00768d1fe9bc22dd0e67e70106e562f70cdcb011e707",
+    "manual_adjustment_count": 0,
+    "missing_feature_games": {
+      "401872642": "missing_point_in_time_epa;FCS_OUTSIDE_PROVIDER_ADVANCED_COVERAGE"
+    },
+    "official_publication_status": "NOT_PUBLISHED;LOCAL_GOVERNED_DRAFT",
+    "policy_configuration_sha256": "7e1eaa873e6a2f122bdca3366f3f65422096c8d8b1c5a60d5ba529dca157273b",
+    "season": 2026,
+    "source_database_sha256": "09d0bcda684356001bacf8bc9e42939add56b053f405564d9be924e39c0cf842",
+    "totals": {
+      "code_commit_sha": "3338514e4be034c1e61f5ec5bfc46032f231301d",
+      "configuration": "weekly-rolling-origin-component-ridge-v1",
+      "data_snapshot_sha256": "b8e48027c2bb7274b0d2aee313a1dd8e66736f8ff586e6cf5f9d195b54ff9fcf",
+      "feature_schema": "pit-epa-levels-v1",
+      "name": "pit_epa_component_total_linear",
+      "version": "pit-epa-component-total-linear-v1"
+    },
+    "totals_and_unified_status": "SHADOW_NOT_PRODUCTION_ELIGIBLE",
+    "totals_reliability_policy": "total-reliability-v1",
+    "unified_shadow_policy": "unified-shadow-top-five-v1",
+    "week": 14
+  },
+  "original_games": 11,
+  "performance": {
+    "ATS_ALL": {
+      "abs_error_20_plus": 0,
+      "abs_error_30_plus": 0,
+      "bias_actual_minus_prediction": 0.260232,
+      "error_metric_scope": "MODEL_FORECASTS_ONLY_SAME_COHORT_LOCKED_LINE_BENCHMARK",
+      "hit_rate": 0.818182,
+      "hit_rate_wilson95": [
+        0.523019,
+        0.948632
+      ],
+      "locked_line_baseline_mae": 8.0,
+      "locked_line_baseline_rmse": 9.912114,
+      "losses": 2,
+      "mae": 5.659403,
+      "model_metrics_n": 10,
+      "n": 11,
+      "no_forecast_count": 1,
+      "pushes": 0,
+      "rmse": 8.263275,
+      "roi": 0.561983,
+      "units_exact": "68/11",
+      "units_minus110": 6.181818,
+      "wins": 9
+    },
+    "ATS_FALLBACK": {
+      "abs_error_20_plus": 0,
+      "abs_error_30_plus": 0,
+      "bias_actual_minus_prediction": null,
+      "error_metric_scope": "MODEL_FORECASTS_ONLY_SAME_COHORT_LOCKED_LINE_BENCHMARK",
+      "hit_rate": 0.0,
+      "hit_rate_wilson95": [
+        0.0,
+        0.793451
+      ],
+      "locked_line_baseline_mae": null,
+      "locked_line_baseline_rmse": null,
+      "losses": 1,
+      "mae": null,
+      "model_metrics_n": 0,
+      "n": 1,
+      "no_forecast_count": 1,
+      "pushes": 0,
+      "rmse": null,
+      "roi": -1.0,
+      "units_exact": "-1",
+      "units_minus110": -1.0,
+      "wins": 0
+    },
+    "ATS_MODEL_FORECASTS": {
+      "abs_error_20_plus": 0,
+      "abs_error_30_plus": 0,
+      "bias_actual_minus_prediction": 0.260232,
+      "error_metric_scope": "MODEL_FORECASTS_ONLY_SAME_COHORT_LOCKED_LINE_BENCHMARK",
+      "hit_rate": 0.9,
+      "hit_rate_wilson95": [
+        0.59585,
+        0.982124
+      ],
+      "locked_line_baseline_mae": 8.0,
+      "locked_line_baseline_rmse": 9.912114,
+      "losses": 1,
+      "mae": 5.659403,
+      "model_metrics_n": 10,
+      "n": 10,
+      "no_forecast_count": 0,
+      "pushes": 0,
+      "rmse": 8.263275,
+      "roi": 0.718182,
+      "units_exact": "79/11",
+      "units_minus110": 7.181818,
+      "wins": 9
+    },
+    "ATS_RESEARCH_TOP10": {
+      "abs_error_20_plus": 0,
+      "abs_error_30_plus": 0,
+      "bias_actual_minus_prediction": 0.260232,
+      "error_metric_scope": "MODEL_FORECASTS_ONLY_SAME_COHORT_LOCKED_LINE_BENCHMARK",
+      "hit_rate": 0.9,
+      "hit_rate_wilson95": [
+        0.59585,
+        0.982124
+      ],
+      "locked_line_baseline_mae": 8.0,
+      "locked_line_baseline_rmse": 9.912114,
+      "losses": 1,
+      "mae": 5.659403,
+      "model_metrics_n": 10,
+      "n": 10,
+      "no_forecast_count": 0,
+      "pushes": 0,
+      "rmse": 8.263275,
+      "roi": 0.718182,
+      "units_exact": "79/11",
+      "units_minus110": 7.181818,
+      "wins": 9
+    },
+    "ATS_RESEARCH_TOP5": {
+      "abs_error_20_plus": 0,
+      "abs_error_30_plus": 0,
+      "bias_actual_minus_prediction": -0.216547,
+      "error_metric_scope": "MODEL_FORECASTS_ONLY_SAME_COHORT_LOCKED_LINE_BENCHMARK",
+      "hit_rate": 0.8,
+      "hit_rate_wilson95": [
+        0.375535,
+        0.963776
+      ],
+      "locked_line_baseline_mae": 5.1,
+      "locked_line_baseline_rmse": 5.5,
+      "losses": 1,
+      "mae": 2.967837,
+      "model_metrics_n": 5,
+      "n": 5,
+      "no_forecast_count": 0,
+      "pushes": 0,
+      "rmse": 3.424974,
+      "roi": 0.527273,
+      "units_exact": "29/11",
+      "units_minus110": 2.636364,
+      "wins": 4
+    },
+    "GOVERNED_ATS_TOP5": {
+      "abs_error_20_plus": 0,
+      "abs_error_30_plus": 0,
+      "bias_actual_minus_prediction": -0.842079,
+      "error_metric_scope": "MODEL_FORECASTS_ONLY_SAME_COHORT_LOCKED_LINE_BENCHMARK",
+      "hit_rate": 0.8,
+      "hit_rate_wilson95": [
+        0.375535,
+        0.963776
+      ],
+      "locked_line_baseline_mae": 9.7,
+      "locked_line_baseline_rmse": 12.48399,
+      "losses": 1,
+      "mae": 8.625956,
+      "model_metrics_n": 5,
+      "n": 5,
+      "no_forecast_count": 0,
+      "pushes": 0,
+      "rmse": 11.325639,
+      "roi": 0.527273,
+      "units_exact": "29/11",
+      "units_minus110": 2.636364,
+      "wins": 4
+    },
+    "LEGACY_MIXED_RESEARCH_TOP5": {
+      "abs_error_20_plus": 0,
+      "abs_error_30_plus": 0,
+      "bias_actual_minus_prediction": 5.248114,
+      "error_metric_scope": "MODEL_FORECASTS_ONLY_SAME_COHORT_LOCKED_LINE_BENCHMARK",
+      "hit_rate": 0.6,
+      "hit_rate_wilson95": [
+        0.230724,
+        0.882379
+      ],
+      "locked_line_baseline_mae": 8.5,
+      "locked_line_baseline_rmse": 9.287088,
+      "losses": 2,
+      "mae": 8.739789,
+      "model_metrics_n": 5,
+      "n": 5,
+      "no_forecast_count": 0,
+      "pushes": 0,
+      "rmse": 9.790029,
+      "roi": 0.145455,
+      "units_exact": "8/11",
+      "units_minus110": 0.727273,
+      "wins": 3
+    },
+    "TOTAL_ALL": {
+      "abs_error_20_plus": 1,
+      "abs_error_30_plus": 0,
+      "bias_actual_minus_prediction": 4.541708,
+      "error_metric_scope": "MODEL_FORECASTS_ONLY_SAME_COHORT_LOCKED_LINE_BENCHMARK",
+      "hit_rate": 0.6,
+      "hit_rate_wilson95": [
+        0.312674,
+        0.83182
+      ],
+      "locked_line_baseline_mae": 12.0,
+      "locked_line_baseline_rmse": 13.298496,
+      "losses": 4,
+      "mae": 11.622154,
+      "model_metrics_n": 10,
+      "n": 10,
+      "no_forecast_count": 0,
+      "pushes": 0,
+      "rmse": 12.897475,
+      "roi": 0.145455,
+      "units_exact": "16/11",
+      "units_minus110": 1.454545,
+      "wins": 6
+    },
+    "TOTAL_RESEARCH_TOP10": {
+      "abs_error_20_plus": 1,
+      "abs_error_30_plus": 0,
+      "bias_actual_minus_prediction": 4.541708,
+      "error_metric_scope": "MODEL_FORECASTS_ONLY_SAME_COHORT_LOCKED_LINE_BENCHMARK",
+      "hit_rate": 0.6,
+      "hit_rate_wilson95": [
+        0.312674,
+        0.83182
+      ],
+      "locked_line_baseline_mae": 12.0,
+      "locked_line_baseline_rmse": 13.298496,
+      "losses": 4,
+      "mae": 11.622154,
+      "model_metrics_n": 10,
+      "n": 10,
+      "no_forecast_count": 0,
+      "pushes": 0,
+      "rmse": 12.897475,
+      "roi": 0.145455,
+      "units_exact": "16/11",
+      "units_minus110": 1.454545,
+      "wins": 6
+    },
+    "TOTAL_RESEARCH_TOP5": {
+      "abs_error_20_plus": 0,
+      "abs_error_30_plus": 0,
+      "bias_actual_minus_prediction": 5.248114,
+      "error_metric_scope": "MODEL_FORECASTS_ONLY_SAME_COHORT_LOCKED_LINE_BENCHMARK",
+      "hit_rate": 0.6,
+      "hit_rate_wilson95": [
+        0.230724,
+        0.882379
+      ],
+      "locked_line_baseline_mae": 8.5,
+      "locked_line_baseline_rmse": 9.287088,
+      "losses": 2,
+      "mae": 8.739789,
+      "model_metrics_n": 5,
+      "n": 5,
+      "no_forecast_count": 0,
+      "pushes": 0,
+      "rmse": 9.790029,
+      "roi": 0.145455,
+      "units_exact": "8/11",
+      "units_minus110": 0.727273,
+      "wins": 3
+    }
+  },
+  "qualified_closes": 0,
+  "score_discrepancies": 0,
+  "season": 2026,
+  "selections_graded": 21,
+  "status": "GRADING_COMPLETE_CLV_AND_ONE_SEQUENCE_INCOMPLETE",
+  "total_skips": 1,
+  "validated_scoring_sequences": 20,
+  "week": 14
+}
