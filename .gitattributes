@@ -247,3 +247,6 @@ outputs/2026-week7-owner-review/OWNER-APPROVED-WEEK-7-CUSTODY-VERIFICATION.json 
 outputs/2026-week7-owner-review/week7_final_selection_review_2026-10-13.md text eol=crlf
 outputs/2026-week7-owner-review/week7_owner_approval_candidate.json text eol=crlf
 outputs/week_1_2026_report.md text eol=crlf
+
+# Immutable Week 14 postgame evidence and audit bytes.
+outputs/2026-week14-postgame-*/** -text
