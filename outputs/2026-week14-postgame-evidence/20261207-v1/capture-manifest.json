@@ -1,0 +1,434 @@
+{
+  "capture_code_sha256_lf": "a0be4ba6d35ad684889d551957699a5a17d1443e0c57d186f4f3a2209ef6500d",
+  "captured_at_utc": "2026-12-07T19:23:01.368986+00:00",
+  "closing_lines_qualification": "POSTGAME_LABELS_NOT_TIMESTAMP_QUALIFIED_PREGAME_QUOTES",
+  "optional_failures": [],
+  "postgame_only": true,
+  "prediction_or_database_writes": false,
+  "pregame_inventory_sha256": "cc5f4f7401c9c14199d35e1472769cfda2ed38e61a7ec01aac7029bf3bfab1c1",
+  "pregame_source_commit": "a29787aac86528fead7a81e2f478189010beb9ac",
+  "records": [
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard",
+      "http_status": 200,
+      "name": "espn-scoreboard",
+      "parameters": {
+        "groups": 80,
+        "limit": 300,
+        "seasontype": 2,
+        "week": 14,
+        "year": 2026
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "path": "espn-scoreboard.json.gz",
+      "provider": "ESPN",
+      "raw_bytes": 156387,
+      "raw_sha256": "9e8b9998ab332cea65f0f7c0ddfe1bcbe189493109d379db4a04f106c5c3c975",
+      "received_at_utc": "2026-12-07T19:22:59.802438+00:00",
+      "records": null,
+      "requested_at_utc": "2026-12-07T19:22:59.388047+00:00",
+      "resolved_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?year=2026&week=14&seasontype=2&groups=80&limit=300",
+      "status": "CAPTURED",
+      "stored_sha256": "0d422c6c0d38328ee83dc45dcdf3dc56570ff2edab3f6056d1a9ca5da0d3aca6"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard",
+      "http_status": 200,
+      "name": "espn-fcs-scoreboard",
+      "parameters": {
+        "groups": 81,
+        "limit": 300,
+        "seasontype": 2,
+        "week": 14,
+        "year": 2026
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "path": "espn-fcs-scoreboard.json.gz",
+      "provider": "ESPN",
+      "raw_bytes": 154966,
+      "raw_sha256": "57edb2dff6c3fde4db52500e0ecab9f3e07f1691f09e889899ea99e1acb038f6",
+      "received_at_utc": "2026-12-07T19:22:59.793439+00:00",
+      "records": null,
+      "requested_at_utc": "2026-12-07T19:22:59.390051+00:00",
+      "resolved_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?year=2026&week=14&seasontype=2&groups=81&limit=300",
+      "status": "CAPTURED",
+      "stored_sha256": "e465960efe4ff42910f5ac322b1cce4614f9c7e03bb9430345b722a79e172ad7"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "http_status": 200,
+      "name": "espn-401858318",
+      "parameters": {
+        "event": "401858318"
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "path": "espn-401858318.json.gz",
+      "provider": "ESPN",
+      "raw_bytes": 553917,
+      "raw_sha256": "d40ed4ece40355878bd54837b62308c11e83e1d9ec84fee5eb2396fefd544da0",
+      "received_at_utc": "2026-12-07T19:22:59.821103+00:00",
+      "records": null,
+      "requested_at_utc": "2026-12-07T19:22:59.392046+00:00",
+      "resolved_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401858318",
+      "status": "CAPTURED",
+      "stored_sha256": "319a622da0fedf3b5c395ae40d1dc11d2b16c9316de948a39d05fdd18ebf3ae3"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "http_status": 200,
+      "name": "espn-401869532",
+      "parameters": {
+        "event": "401869532"
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "path": "espn-401869532.json.gz",
+      "provider": "ESPN",
+      "raw_bytes": 609507,
+      "raw_sha256": "e3f2ff929d0748ee948ccb403e981b5facf8c4a1b0b8e20b8068a89839eeb0e1",
+      "received_at_utc": "2026-12-07T19:22:59.808585+00:00",
+      "records": null,
+      "requested_at_utc": "2026-12-07T19:22:59.394047+00:00",
+      "resolved_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869532",
+      "status": "CAPTURED",
+      "stored_sha256": "1f3c9522c9f70784a672ed9cedd2a0c8f342fe329605783380e002a21b8b5c63"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "http_status": 200,
+      "name": "espn-401869533",
+      "parameters": {
+        "event": "401869533"
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "path": "espn-401869533.json.gz",
+      "provider": "ESPN",
+      "raw_bytes": 633837,
+      "raw_sha256": "28870aeb2af1da416343c061b21a386c949037ffaf5d19885b60b4e086df7cc9",
+      "received_at_utc": "2026-12-07T19:22:59.842173+00:00",
+      "records": null,
+      "requested_at_utc": "2026-12-07T19:22:59.394974+00:00",
+      "resolved_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869533",
+      "status": "CAPTURED",
+      "stored_sha256": "1d4fbc71b725af8400030b41595333092aa3b0b87628b51daea259faabd9613d"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "http_status": 200,
+      "name": "espn-401869534",
+      "parameters": {
+        "event": "401869534"
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "path": "espn-401869534.json.gz",
+      "provider": "ESPN",
+      "raw_bytes": 540004,
+      "raw_sha256": "676a10e9fa79fa408b8962ae27b4bcbc0eae6e3dc57a0aabe5136f81ef3be71a",
+      "received_at_utc": "2026-12-07T19:22:59.831298+00:00",
+      "records": null,
+      "requested_at_utc": "2026-12-07T19:22:59.394974+00:00",
+      "resolved_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869534",
+      "status": "CAPTURED",
+      "stored_sha256": "fc9771e95c1d2901b81abbf11cc7678f42ee264db99f833ba1d5e4f60cfe8b42"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "http_status": 200,
+      "name": "espn-401869535",
+      "parameters": {
+        "event": "401869535"
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "path": "espn-401869535.json.gz",
+      "provider": "ESPN",
+      "raw_bytes": 476108,
+      "raw_sha256": "e36dc66a75f6cbbed2bfabc368c6bc4a40788d4afddf8c8f53e7acf94128b98b",
+      "received_at_utc": "2026-12-07T19:23:00.033919+00:00",
+      "records": null,
+      "requested_at_utc": "2026-12-07T19:22:59.799438+00:00",
+      "resolved_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869535",
+      "status": "CAPTURED",
+      "stored_sha256": "f338de0b952201929d6e7ab46f221b5c426f9bc2338ca77eb838c75725ad8d35"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "http_status": 200,
+      "name": "espn-401869536",
+      "parameters": {
+        "event": "401869536"
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "path": "espn-401869536.json.gz",
+      "provider": "ESPN",
+      "raw_bytes": 560136,
+      "raw_sha256": "ea4248eaa2092e6d1c41823c299ed80110ab1e76cfcb958ec9b351e07a6515c5",
+      "received_at_utc": "2026-12-07T19:23:00.013430+00:00",
+      "records": null,
+      "requested_at_utc": "2026-12-07T19:22:59.803438+00:00",
+      "resolved_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869536",
+      "status": "CAPTURED",
+      "stored_sha256": "d0df85c3a035e072b85bf8c0dd3a4bfada72f3d8e9b0ec89e8a9852ac27c2335"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "http_status": 200,
+      "name": "espn-401869542",
+      "parameters": {
+        "event": "401869542"
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "path": "espn-401869542.json.gz",
+      "provider": "ESPN",
+      "raw_bytes": 518277,
+      "raw_sha256": "e09285d713af908f7f0a915a36c09f54009adeec09a6a59e8d6c596e650b3077",
+      "received_at_utc": "2026-12-07T19:23:00.025915+00:00",
+      "records": null,
+      "requested_at_utc": "2026-12-07T19:22:59.810587+00:00",
+      "resolved_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869542",
+      "status": "CAPTURED",
+      "stored_sha256": "f5790079f04634b5eea93e664bc2f294ae4a54cb9ba001498e95401d629ccb50"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "http_status": 200,
+      "name": "espn-401869545",
+      "parameters": {
+        "event": "401869545"
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "path": "espn-401869545.json.gz",
+      "provider": "ESPN",
+      "raw_bytes": 605966,
+      "raw_sha256": "f1a67f3aa770c3a148ea7834ec0cec71c09f0d9dbe142c52e8a0d9614919ba56",
+      "received_at_utc": "2026-12-07T19:23:00.089426+00:00",
+      "records": null,
+      "requested_at_utc": "2026-12-07T19:22:59.824171+00:00",
+      "resolved_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869545",
+      "status": "CAPTURED",
+      "stored_sha256": "f95034a5d326142bd3199037250b82ca1d2239cb5869beb0368e5a054b70df4c"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "http_status": 200,
+      "name": "espn-401869546",
+      "parameters": {
+        "event": "401869546"
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "path": "espn-401869546.json.gz",
+      "provider": "ESPN",
+      "raw_bytes": 578646,
+      "raw_sha256": "a08adcc667233de9b42cf76435e33e82502865a781ef210123320e72a15e8641",
+      "received_at_utc": "2026-12-07T19:23:00.102099+00:00",
+      "records": null,
+      "requested_at_utc": "2026-12-07T19:22:59.844176+00:00",
+      "resolved_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869546",
+      "status": "CAPTURED",
+      "stored_sha256": "3f4d240b280ce9550030b689d03415e0dbd2bbdd391dc36462e81fd76c50c414"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "http_status": 200,
+      "name": "espn-401872642",
+      "parameters": {
+        "event": "401872642"
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "path": "espn-401872642.json.gz",
+      "provider": "ESPN",
+      "raw_bytes": 701830,
+      "raw_sha256": "91a762ca8581d3f6166df5d85b33c77bcfbeec39ed5abfa0270c7fec62b0720d",
+      "received_at_utc": "2026-12-07T19:23:00.052325+00:00",
+      "records": null,
+      "requested_at_utc": "2026-12-07T19:22:59.851185+00:00",
+      "resolved_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401872642",
+      "status": "CAPTURED",
+      "stored_sha256": "72732e11dea9cbfa580bce540d7d1611304b067d65d685218c490c65a63f0e7b"
+    },
+    {
+      "endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary",
+      "http_status": 200,
+      "name": "espn-401874049",
+      "parameters": {
+        "event": "401874049"
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "path": "espn-401874049.json.gz",
+      "provider": "ESPN",
+      "raw_bytes": 580092,
+      "raw_sha256": "9525235c523bd07e182fae32bbc49ebc73ff27dcde2444667714ea7305d2b5a4",
+      "received_at_utc": "2026-12-07T19:23:00.374682+00:00",
+      "records": null,
+      "requested_at_utc": "2026-12-07T19:23:00.018399+00:00",
+      "resolved_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401874049",
+      "status": "CAPTURED",
+      "stored_sha256": "c7c6735e8f74a7db6a767bf8292d3c9fc05baa417fba1ef4490931a4e5100f0a"
+    },
+    {
+      "endpoint": "https://api.collegefootballdata.com/games",
+      "http_status": 200,
+      "name": "cfbd-games",
+      "parameters": {
+        "seasonType": "regular",
+        "week": 14,
+        "year": 2026
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "path": "cfbd-games.json.gz",
+      "provider": "CFBD",
+      "raw_bytes": 26545,
+      "raw_sha256": "aa1bd3375ade55799cfa74e05d334f35b644c9dc3bdf4c2f5ba90a91adfd3194",
+      "received_at_utc": "2026-12-07T19:23:00.269874+00:00",
+      "records": 33,
+      "requested_at_utc": "2026-12-07T19:23:00.037922+00:00",
+      "resolved_url": "https://api.collegefootballdata.com/games?year=2026&week=14&seasonType=regular",
+      "status": "CAPTURED",
+      "stored_sha256": "d68bbad1a0fc4a96fe6e2b4b8d2b04fbe9bf6e03f43809b7b71d2f6a74680a95"
+    },
+    {
+      "endpoint": "https://api.collegefootballdata.com/games/teams",
+      "http_status": 200,
+      "name": "cfbd-team-stats",
+      "parameters": {
+        "seasonType": "regular",
+        "week": 14,
+        "year": 2026
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "path": "cfbd-team-stats.json.gz",
+      "provider": "CFBD",
+      "raw_bytes": 52912,
+      "raw_sha256": "a69a9dac77b19ab6e26bf4fb45b23c1773d13ebd0abac815de3aa7a6c6c2884c",
+      "received_at_utc": "2026-12-07T19:23:00.380679+00:00",
+      "records": 19,
+      "requested_at_utc": "2026-12-07T19:23:00.042391+00:00",
+      "resolved_url": "https://api.collegefootballdata.com/games/teams?year=2026&week=14&seasonType=regular",
+      "status": "CAPTURED",
+      "stored_sha256": "1f3348e62c7e6b7e4e511b9fa0021561dd5584b9cc6d17cbfb63bdfbf4ee4a12"
+    },
+    {
+      "endpoint": "https://api.collegefootballdata.com/games/players",
+      "http_status": 200,
+      "name": "cfbd-player-stats",
+      "parameters": {
+        "seasonType": "regular",
+        "week": 14,
+        "year": 2026
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "path": "cfbd-player-stats.json.gz",
+      "provider": "CFBD",
+      "raw_bytes": 541480,
+      "raw_sha256": "4ce505c32e21d13e40fd1e0b1c3fe7e426dbea22bc410444a8fb1a826947e572",
+      "received_at_utc": "2026-12-07T19:23:00.927361+00:00",
+      "records": 19,
+      "requested_at_utc": "2026-12-07T19:23:00.057321+00:00",
+      "resolved_url": "https://api.collegefootballdata.com/games/players?year=2026&week=14&seasonType=regular",
+      "status": "CAPTURED",
+      "stored_sha256": "7ec0dd1271aa2fcf01f4385a1a9f26fbc61d45939646a54e9556701f25a914f6"
+    },
+    {
+      "endpoint": "https://api.collegefootballdata.com/stats/game/advanced",
+      "http_status": 200,
+      "name": "cfbd-advanced",
+      "parameters": {
+        "excludeGarbageTime": "false",
+        "seasonType": "regular",
+        "week": 14,
+        "year": 2026
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "path": "cfbd-advanced.json.gz",
+      "provider": "CFBD",
+      "raw_bytes": 70811,
+      "raw_sha256": "8badb805d1eeb0986d650cf73c294a39b4199e66ddc55c016e3819912cdfd1cb",
+      "received_at_utc": "2026-12-07T19:23:00.846595+00:00",
+      "records": 38,
+      "requested_at_utc": "2026-12-07T19:23:00.092097+00:00",
+      "resolved_url": "https://api.collegefootballdata.com/stats/game/advanced?year=2026&week=14&seasonType=regular&excludeGarbageTime=false",
+      "status": "CAPTURED",
+      "stored_sha256": "f3ca0c21c651bfda9ead6aa057015872998b9e3d2f3dd8099b729b7b4c6e4e22"
+    },
+    {
+      "endpoint": "https://api.collegefootballdata.com/drives",
+      "http_status": 200,
+      "name": "cfbd-drives",
+      "parameters": {
+        "seasonType": "regular",
+        "week": 14,
+        "year": 2026
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "path": "cfbd-drives.json.gz",
+      "provider": "CFBD",
+      "raw_bytes": 244932,
+      "raw_sha256": "f6262731397d0650842c49b716d5ee8889084f4d68a290c86cc7382d6ccf457b",
+      "received_at_utc": "2026-12-07T19:23:00.441477+00:00",
+      "records": 445,
+      "requested_at_utc": "2026-12-07T19:23:00.106208+00:00",
+      "resolved_url": "https://api.collegefootballdata.com/drives?year=2026&week=14&seasonType=regular",
+      "status": "CAPTURED",
+      "stored_sha256": "41c61f73d3b514be8e7c32b0aa3f4ccd3d7bd15c413a9b660afee97710d9076a"
+    },
+    {
+      "endpoint": "https://api.collegefootballdata.com/plays",
+      "http_status": 200,
+      "name": "cfbd-plays",
+      "parameters": {
+        "seasonType": "regular",
+        "week": 14,
+        "year": 2026
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "path": "cfbd-plays.json.gz",
+      "provider": "CFBD",
+      "raw_bytes": 2228660,
+      "raw_sha256": "a72ec24fa1596908d2df395448aa2c471886cd1d5b970590ff2b10dd07f5708d",
+      "received_at_utc": "2026-12-07T19:23:01.363089+00:00",
+      "records": 3391,
+      "requested_at_utc": "2026-12-07T19:23:00.272880+00:00",
+      "resolved_url": "https://api.collegefootballdata.com/plays?year=2026&week=14&seasonType=regular",
+      "status": "CAPTURED",
+      "stored_sha256": "95de658baa7e096f916c752ab80e1075801b5a9bd1d53ccad269c9c1e07f5134"
+    },
+    {
+      "endpoint": "https://api.collegefootballdata.com/lines",
+      "http_status": 200,
+      "name": "cfbd-lines",
+      "parameters": {
+        "seasonType": "regular",
+        "week": 14,
+        "year": 2026
+      },
+      "parser_version": "week14-postgame-capture-v1",
+      "path": "cfbd-lines.json.gz",
+      "provider": "CFBD",
+      "raw_bytes": 11328,
+      "raw_sha256": "f73872597f057d2064f904ad9277d86d825e0c84a518786e4f84409f014f2476",
+      "received_at_utc": "2026-12-07T19:23:00.892579+00:00",
+      "records": 19,
+      "requested_at_utc": "2026-12-07T19:23:00.378702+00:00",
+      "resolved_url": "https://api.collegefootballdata.com/lines?year=2026&week=14&seasonType=regular",
+      "status": "CAPTURED",
+      "stored_sha256": "db07f6ab8c60aab0fb9da468889660fab7dc0861bd901ea60242a697d48c3b4a"
+    }
+  ],
+  "required_failures": [],
+  "required_game_ids": [
+    "401858318",
+    "401869532",
+    "401869533",
+    "401869534",
+    "401869535",
+    "401869536",
+    "401869542",
+    "401869545",
+    "401869546",
+    "401872642",
+    "401874049"
+  ],
+  "season": 2026,
+  "source_commit": "00f22b6a7f95ae566ef0bbf7478014c0ff0b8636",
+  "status": "CAPTURED_REQUIRES_RECONCILIATION",
+  "version": "week14-postgame-capture-v1",
+  "week": 14
+}
