@@ -1,0 +1,7 @@
+game_id,play_id,type,classification_basis,points_with_bundled_conversion,text,period,clock,event_id,original_espn_type,original_cfbd_type,points_including_bundled_conversion,cfbd_text,scoring_team,source_sha256
+401869534,40186953480,Fumble Return Touchdown,ESPN_TEXT_AND_CFBD_DEFENSIVE_SCORE_ID_CLOCK_CORROBORATED,7,Sammy Omosigho 57 Yd Fumble Return (Mateen Bhaghani Kick),1,8:44,,,,,,,
+401869534,,DERIVED_DEFENSIVE_FUMBLE_RETURN_TOUCHDOWN,Validated scoring sequence + scoring team is CFBD defense + matched play ID/clock/post-play scores + corroborated fumble-return descriptions,,Isaiah Jones 27 Yd Fumble Return (Nico Radicic Kick),2,6:23,401869534292,Sack,Sack,7,"(06:33) Shotgun #14 T.Dieffenbach sacked for loss of 1 yard to the UCL27 (#9 S.Daley), fumble by #14 T.Dieffenbach recovered by IU  #46 I.Jones at UCL27 #46 I.Jones return 27 yards to the UCL00 TOUCHDOWN, clock 06:23 #15 N.Radicic kick attempt good (H: #93 Q.Warren, LS: #47 J.Tolle)",Indiana,676a10e9fa79fa408b8962ae27b4bcbc0eae6e3dc57a0aabe5136f81ef3be71a
+401869536,401869536657,Safety,ESPN_TYPED_EVENT,2,Team Safety ,4,11:37,,,,,,,
+401869545,40186954578,Punt Return Touchdown,ESPN_TYPED_EVENT,7,Sacovie White-Helton 56 Yd Punt Return (Peyton Woodring Kick),1,8:52,,,,,,,
+401869546,401869546609,Interception Return Touchdown,ESPN_TYPED_EVENT,7,MJ Stroud 47 Yd Interception Return (Tripp Bryant Kick),3,1:03,,,,,,,
+401874049,401874049142,Safety,ESPN_TYPED_EVENT,2,Team Safety,1,4:50,,,,,,,
